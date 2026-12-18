@@ -71,7 +71,7 @@
         <span class="btn__text">Start a Project</span>
         <span class="btn__icon" aria-hidden="true">↗</span>
       </a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
         <span></span>
         <span></span>
       </button>
@@ -100,6 +100,7 @@
          =================================================================== -->
     <section class="hero" id="hero">
       <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero__grid-lines" aria-hidden="true"></div>
 
       <div class="hero__media-wrap" data-parallax="0.14">
         <img src="assets/hero-sculpture.jpg" alt="Vyntra abstract liquid glass and bone stone sculpture" class="hero__media" />
@@ -109,9 +110,10 @@
       <div class="container hero__inner">
         <div class="hero__top-row" data-hero-reveal>
           <span class="hero__badge">
-            <span class="eyebrow__dot" style="color: var(--ink-champagne);"></span>
+            <span class="eyebrow__dot"></span>
             Booking Q1 2027 · Creative Studio
           </span>
+          <span class="hero__location-tag">India · Working Worldwide</span>
         </div>
 
         <h1 class="hero__title" id="hero-title">
@@ -133,7 +135,7 @@
               </a>
               <button type="button" class="hero__reel-btn" id="open-reel-hero" data-magnetic data-cursor="PLAY REEL">
                 <span class="hero__reel-icon" aria-hidden="true">
-                  <svg width="13" height="14" viewBox="0 0 13 14" fill="currentColor"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
+                  <svg width="12" height="14" viewBox="0 0 13 14" fill="currentColor"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
                 </span>
                 <span>Watch 2026 Showreel</span>
               </button>
@@ -158,6 +160,7 @@
 
       <div class="container hero__bottom">
         <div class="hero__meta-item">
+          <span class="status-dot-live" aria-hidden="true"></span>
           <span>Local Studio Time</span>
           <strong id="studio-clock">--:--:-- IST</strong>
         </div>
@@ -197,7 +200,7 @@
     </div>
 
     <!-- ===================================================================
-         MANIFESTO & METRICS (WARM CREAM #DCD2C8)
+         MANIFESTO, METRICS & PARTNER ROSTER (WARM CREAM #DCD2C8)
          =================================================================== -->
     <section class="section-cream" id="manifesto">
       <div class="container">
@@ -243,7 +246,7 @@
                   <span>Studio Identity</span>
                   <div>Tactile Luxury Meets Digital Motion</div>
                 </div>
-                <img src="assets/vyntra-logo-cream.png" alt="Vyntra mark" style="height: 20px; width: auto;" />
+                <img src="assets/vyntra-logo-cream.png" alt="Vyntra mark" class="inline-mark" />
               </div>
             </div>
             <p class="manifesto__note">
@@ -254,20 +257,36 @@
 
         <div class="stats-strip" data-reveal>
           <div class="stat-item">
+            <span class="stat-item__idx">01</span>
             <div class="stat-item__value"><span data-count="6">0</span></div>
             <div class="stat-item__label">Integrated Disciplines</div>
           </div>
           <div class="stat-item">
+            <span class="stat-item__idx">02</span>
             <div class="stat-item__value"><span data-count="120">0</span>+</div>
             <div class="stat-item__label">Campaigns &amp; Launches</div>
           </div>
           <div class="stat-item">
+            <span class="stat-item__idx">03</span>
             <div class="stat-item__value"><span data-count="4.8" data-decimals="1">0</span>×</div>
             <div class="stat-item__label">Avg. Social Growth Lift</div>
           </div>
           <div class="stat-item">
+            <span class="stat-item__idx">04</span>
             <div class="stat-item__value"><span data-count="98">0</span>%</div>
             <div class="stat-item__label">Client Retention Rate</div>
+          </div>
+        </div>
+
+        <div class="partners-band" data-reveal>
+          <span class="partners-band__label">Selected Brand Collaborations</span>
+          <div class="partners-grid">
+            <button type="button" class="partner-mark" data-open-case="maison-velour" data-cursor="CASE">Maison Velour</button>
+            <button type="button" class="partner-mark partner-mark--sans" data-open-case="nocturne-film" data-cursor="CASE">Nocturne</button>
+            <button type="button" class="partner-mark" data-open-case="kinetik-flagship" data-cursor="CASE">Aurelia Labs</button>
+            <button type="button" class="partner-mark partner-mark--sans" data-open-case="solis-social" data-cursor="CASE">Solis</button>
+            <button type="button" class="partner-mark" data-open-case="atelier-print" data-cursor="CASE">Atelier Editions</button>
+            <button type="button" class="partner-mark partner-mark--sans" data-open-case="vyntra-lab" data-cursor="CASE">Obsidian Lab</button>
           </div>
         </div>
       </div>
@@ -276,14 +295,14 @@
     <!-- ===================================================================
          INTERACTIVE 6-SERVICE SHOWCASE (DARK OXBLOOD #2D0E13)
          =================================================================== -->
-    <section class="section-dark" id="services">
+    <section class="section-dark section-dark--ambient" id="services">
       <div class="container">
         <div class="section-header" data-reveal>
           <div>
             <span class="eyebrow"><span class="eyebrow__dot"></span> What We Do</span>
             <h2 class="section-title">
               Six disciplines,<br />
-              <span class="serif-italic" style="color: var(--ink-champagne-soft);">infinite</span> momentum.
+              <span class="serif-italic text-champagne">infinite</span> momentum.
             </h2>
           </div>
           <p class="section-subtitle">
@@ -295,7 +314,7 @@
           <div class="services-list" id="services-list">
 
             <!-- 01 Designing -->
-            <article class="service-row is-active" data-service-index="0" data-cursor="EXPLORE">
+            <article class="service-row is-active" data-service-index="0" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="true">
               <div class="service-row__head">
                 <span class="service-row__num">01</span>
                 <h3 class="service-row__title">Designing</h3>
@@ -318,7 +337,7 @@
             </article>
 
             <!-- 02 Content -->
-            <article class="service-row" data-service-index="1" data-cursor="EXPLORE">
+            <article class="service-row" data-service-index="1" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
               <div class="service-row__head">
                 <span class="service-row__num">02</span>
                 <h3 class="service-row__title">Content</h3>
@@ -340,7 +359,7 @@
             </article>
 
             <!-- 03 Video -->
-            <article class="service-row" data-service-index="2" data-cursor="EXPLORE">
+            <article class="service-row" data-service-index="2" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
               <div class="service-row__head">
                 <span class="service-row__num">03</span>
                 <h3 class="service-row__title">Video</h3>
@@ -362,7 +381,7 @@
             </article>
 
             <!-- 04 Branding -->
-            <article class="service-row" data-service-index="3" data-cursor="EXPLORE">
+            <article class="service-row" data-service-index="3" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
               <div class="service-row__head">
                 <span class="service-row__num">04</span>
                 <h3 class="service-row__title">Branding</h3>
@@ -384,7 +403,7 @@
             </article>
 
             <!-- 05 Social Media Marketing / Management -->
-            <article class="service-row" data-service-index="4" data-cursor="EXPLORE">
+            <article class="service-row" data-service-index="4" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
               <div class="service-row__head">
                 <span class="service-row__num">05</span>
                 <h3 class="service-row__title">Social Media Marketing &amp; Management</h3>
@@ -406,7 +425,7 @@
             </article>
 
             <!-- 06 Website Development -->
-            <article class="service-row" data-service-index="5" data-cursor="EXPLORE">
+            <article class="service-row" data-service-index="5" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
               <div class="service-row__head">
                 <span class="service-row__num">06</span>
                 <h3 class="service-row__title">Website Development</h3>
@@ -431,27 +450,34 @@
 
           <!-- Sticky Floating Visual Preview -->
           <div class="services-preview" data-reveal="scale">
+            <div class="services-preview__progress" aria-hidden="true">
+              <div class="services-preview__progress-fill" id="preview-progress-fill"></div>
+            </div>
             <div class="services-preview__media">
               <img src="assets/work-design.jpg" alt="Designing showcase" class="services-preview__img is-active" data-preview-img="0" />
-              <img src="assets/work-social.jpg" alt="Content showcase" class="services-preview__img" data-preview-img="1" />
+              <img src="assets/work-content.jpg" alt="Content direction and photography showcase" class="services-preview__img" data-preview-img="1" />
               <img src="assets/work-video.jpg" alt="Video production showcase" class="services-preview__img" data-preview-img="2" />
               <img src="assets/work-branding.jpg" alt="Branding showcase" class="services-preview__img" data-preview-img="3" />
               <img src="assets/work-social.jpg" alt="Social media marketing showcase" class="services-preview__img" data-preview-img="4" />
               <img src="assets/work-web.jpg" alt="Website development showcase" class="services-preview__img" data-preview-img="5" />
               <div class="services-preview__overlay"></div>
               <span class="services-preview__badge" id="preview-badge">01 / DESIGNING</span>
+              <span class="services-preview__counter" id="preview-counter">01 / 06</span>
             </div>
             <div class="services-preview__content">
               <h3 class="services-preview__heading" id="preview-heading">Editorial Graphic &amp; UI Systems</h3>
               <p class="services-preview__copy" id="preview-copy">
-                Sharp typography, modular design libraries, and memorable visual storytelling built to scale effortlessly across print and digital.
+                Sharp typography, modular design libraries, packaging, and tactile print assets built to stay unmistakable across every screen and surface.
               </p>
               <div class="services-preview__foot">
-                <span class="services-preview__metric" id="preview-metric">Avg. Turnaround: 5–10 Days</span>
+                <div class="services-preview__metric-wrap">
+                  <span class="services-preview__metric-label">Studio Benchmark</span>
+                  <span class="services-preview__metric" id="preview-metric">Avg. Turnaround: 5–10 Days</span>
+                </div>
                 <button type="button" class="btn btn--primary btn--sm" id="preview-cta" data-service-target="Designing" data-magnetic>
                   <span class="btn__bg"></span>
                   <span class="btn__text">Book Service</span>
-                  <span class="btn__icon">↗</span>
+                  <span class="btn__icon" aria-hidden="true">↗</span>
                 </button>
               </div>
             </div>
@@ -469,28 +495,32 @@
           <div>
             <span class="eyebrow"><span class="eyebrow__dot"></span> Selected Work</span>
             <h2 class="section-title">
-              Proof in every <span class="serif-italic" style="color: var(--ink-champagne-soft);">pixel</span><br />
+              Proof in every <span class="serif-italic text-champagne">pixel</span><br />
               &amp; frame.
             </h2>
           </div>
 
-          <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
-            <button type="button" class="filter-pill is-active" data-filter="all">All</button>
-            <button type="button" class="filter-pill" data-filter="branding">Branding</button>
-            <button type="button" class="filter-pill" data-filter="design">Design</button>
-            <button type="button" class="filter-pill" data-filter="video">Video</button>
-            <button type="button" class="filter-pill" data-filter="social">Content &amp; Social</button>
-            <button type="button" class="filter-pill" data-filter="web">Web Dev</button>
+          <div class="work-controls">
+            <span class="work-count" id="work-count">Showing 06 of 06 Projects</span>
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+              <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="filter-pill" data-filter="branding" role="tab" aria-selected="false">Branding</button>
+              <button type="button" class="filter-pill" data-filter="design" role="tab" aria-selected="false">Design</button>
+              <button type="button" class="filter-pill" data-filter="video" role="tab" aria-selected="false">Video</button>
+              <button type="button" class="filter-pill" data-filter="social" role="tab" aria-selected="false">Content &amp; Social</button>
+              <button type="button" class="filter-pill" data-filter="web" role="tab" aria-selected="false">Web Dev</button>
+            </div>
           </div>
         </div>
 
         <div class="work-grid" id="work-grid">
 
-          <article class="work-card" data-category="branding design" data-case="maison-velour" data-tilt data-cursor="VIEW CASE">
+          <article class="work-card" data-category="branding design" data-case="maison-velour" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Maison Velour case study">
             <div class="work-card__spotlight"></div>
             <div class="work-card__media">
               <img src="assets/work-branding.jpg" alt="Maison Velour Luxury Fragrance Rebrand" class="work-card__img" />
               <span class="work-card__year">2026</span>
+              <span class="work-card__metric">+210% Launch Revenue</span>
             </div>
             <div class="work-card__body">
               <div>
@@ -502,11 +532,12 @@
             </div>
           </article>
 
-          <article class="work-card" data-category="video" data-case="nocturne-film" data-tilt data-cursor="VIEW CASE">
+          <article class="work-card is-staggered" data-category="video" data-case="nocturne-film" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Nocturne Cinema Campaign case study">
             <div class="work-card__spotlight"></div>
             <div class="work-card__media">
               <img src="assets/work-video.jpg" alt="Nocturne Studio Commercial Film Series" class="work-card__img" />
               <span class="work-card__year">2026</span>
+              <span class="work-card__metric">4.2M Organic Views</span>
             </div>
             <div class="work-card__body">
               <div>
@@ -518,11 +549,12 @@
             </div>
           </article>
 
-          <article class="work-card" data-category="web design" data-case="kinetik-flagship" data-tilt data-cursor="VIEW CASE">
+          <article class="work-card" data-category="web design" data-case="kinetik-flagship" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Aurelia Digital Flagship case study">
             <div class="work-card__spotlight"></div>
             <div class="work-card__media">
-              <img src="assets/work-web.jpg" alt="Kinetik Interactive Flagship Website" class="work-card__img" />
+              <img src="assets/work-web.jpg" alt="Aurelia Interactive Flagship Website" class="work-card__img" />
               <span class="work-card__year">2026</span>
+              <span class="work-card__metric">3.2× Lead Conversion</span>
             </div>
             <div class="work-card__body">
               <div>
@@ -534,11 +566,12 @@
             </div>
           </article>
 
-          <article class="work-card" data-category="social content" data-case="solis-social" data-tilt data-cursor="VIEW CASE">
+          <article class="work-card is-staggered" data-category="social content" data-case="solis-social" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Solis Collective case study">
             <div class="work-card__spotlight"></div>
             <div class="work-card__media">
               <img src="assets/work-social.jpg" alt="Solis Lifestyle Content and Social Growth" class="work-card__img" />
               <span class="work-card__year">2026</span>
+              <span class="work-card__metric">5.4× Paid Social ROAS</span>
             </div>
             <div class="work-card__body">
               <div>
@@ -550,11 +583,12 @@
             </div>
           </article>
 
-          <article class="work-card" data-category="design branding" data-case="atelier-print" data-tilt data-cursor="VIEW CASE">
+          <article class="work-card" data-category="design branding" data-case="atelier-print" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Atelier Editions case study">
             <div class="work-card__spotlight"></div>
             <div class="work-card__media">
               <img src="assets/work-design.jpg" alt="Atelier Print and Editorial Collateral" class="work-card__img" />
               <span class="work-card__year">2025</span>
+              <span class="work-card__metric">4× Press Pickups</span>
             </div>
             <div class="work-card__body">
               <div>
@@ -566,11 +600,12 @@
             </div>
           </article>
 
-          <article class="work-card" data-category="branding video web" data-case="vyntra-lab" data-tilt data-cursor="VIEW CASE">
+          <article class="work-card is-staggered" data-category="branding video web" data-case="vyntra-lab" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Obsidian Object Lab case study">
             <div class="work-card__spotlight"></div>
             <div class="work-card__media">
-              <img src="assets/hero-sculpture.jpg" alt="Lumen Sculptural 3D Identity & Launch" class="work-card__img" />
+              <img src="assets/hero-sculpture.jpg" alt="Obsidian Object Lab Sculptural 3D Identity &amp; Launch" class="work-card__img" />
               <span class="work-card__year">2026</span>
+              <span class="work-card__metric">14K Waitlist Signups</span>
             </div>
             <div class="work-card__body">
               <div>
@@ -582,6 +617,18 @@
             </div>
           </article>
 
+        </div>
+
+        <div class="work-footer-cta" data-reveal>
+          <div>
+            <h3 class="work-footer-cta__title">Ready to feature your brand here next?</h3>
+            <p class="work-footer-cta__sub">We partner with a limited number of ambitious teams each quarter for undivided creative focus.</p>
+          </div>
+          <a href="#contact" class="btn btn--primary" data-magnetic data-cursor="INQUIRE">
+            <span class="btn__bg"></span>
+            <span class="btn__text">Book a Discovery Call</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
@@ -596,7 +643,7 @@
             <span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> How We Work</span>
             <h2 class="section-title section-title--dark">
               Clarity before<br />
-              <span class="serif-italic" style="color: var(--bg-wine);">spectacle.</span>
+              <span class="serif-italic text-wine">spectacle.</span>
             </h2>
           </div>
           <p class="section-subtitle section-subtitle--dark">
@@ -611,30 +658,42 @@
 
           <div class="process-step is-active" data-reveal>
             <div class="process-step__node">01</div>
-            <h3 class="process-step__title">Discover</h3>
-            <p class="process-step__desc">We immerse ourselves in your brand DNA, audience psyche, competitors, and growth targets to uncover your sharpest angle.</p>
-            <div class="process-step__deliver">Audit · Insights · Kickoff</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Week 01</span>
+              <h3 class="process-step__title">Discover</h3>
+              <p class="process-step__desc">We immerse ourselves in your brand DNA, audience psyche, competitors, and growth targets to uncover your sharpest angle.</p>
+              <div class="process-step__deliver">Audit · Insights · Kickoff</div>
+            </div>
           </div>
 
           <div class="process-step delay-1" data-reveal>
             <div class="process-step__node">02</div>
-            <h3 class="process-step__title">Define</h3>
-            <p class="process-step__desc">Creative moodboards, positioning scripts, content pillars, and technical wireframes lock in the visual direction before production begins.</p>
-            <div class="process-step__deliver">Strategy · Art Direction</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Week 02</span>
+              <h3 class="process-step__title">Define</h3>
+              <p class="process-step__desc">Creative moodboards, positioning scripts, content pillars, and technical wireframes lock in the visual direction before production begins.</p>
+              <div class="process-step__deliver">Strategy · Art Direction</div>
+            </div>
           </div>
 
           <div class="process-step delay-2" data-reveal>
             <div class="process-step__node">03</div>
-            <h3 class="process-step__title">Craft</h3>
-            <p class="process-step__desc">Our designers, filmmakers, writers, and developers build every touchpoint under one roof with obsessive polish and motion craft.</p>
-            <div class="process-step__deliver">Design · Film · Dev</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Weeks 03–05</span>
+              <h3 class="process-step__title">Craft</h3>
+              <p class="process-step__desc">Our designers, filmmakers, writers, and developers build every touchpoint under one roof with obsessive polish and motion craft.</p>
+              <div class="process-step__deliver">Design · Film · Dev</div>
+            </div>
           </div>
 
           <div class="process-step delay-3" data-reveal>
             <div class="process-step__node">04</div>
-            <h3 class="process-step__title">Amplify</h3>
-            <p class="process-step__desc">We launch, manage your social presence, iterate with live data, and continuously scale awareness, community, and revenue.</p>
-            <div class="process-step__deliver">Launch · Social · Scale</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Ongoing</span>
+              <h3 class="process-step__title">Amplify</h3>
+              <p class="process-step__desc">We launch, manage your social presence, iterate with live data, and continuously scale awareness, community, and revenue.</p>
+              <div class="process-step__deliver">Launch · Social · Scale</div>
+            </div>
           </div>
         </div>
       </div>
@@ -643,13 +702,15 @@
     <!-- ===================================================================
          CLIENT VOICES & SHOWREEL POSTER (DARK OXBLOOD #2D0E13)
          =================================================================== -->
-    <section class="section-dark" id="voices">
+    <section class="section-dark section-dark--ambient" id="voices">
       <div class="container">
         <div class="testimonials-wrap">
-          <div data-reveal>
+          <div class="testimonial-box" data-reveal>
             <span class="eyebrow"><span class="eyebrow__dot"></span> Client Voices</span>
 
-            <div class="testimonial-stage" id="testimonial-stage" style="margin-top: 2rem;">
+            <div class="testimonial-stage" id="testimonial-stage">
+              <span class="testimonial-mark" aria-hidden="true">“</span>
+
               <blockquote class="testimonial-slide is-active">
                 <p class="testimonial-quote">
                   “Vyntra completely transformed how the market sees us. Our new identity, reels, and website doubled inbound inquiries in under six weeks.”
@@ -696,17 +757,31 @@
               <div class="testimonial-progress" aria-hidden="true">
                 <div class="testimonial-progress__fill" id="testimonial-progress-fill"></div>
               </div>
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-subtle);" id="testimonial-counter">01 / 03</span>
+              <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Choose testimonial">
+                <button type="button" class="testimonial-dot is-active" data-slide-to="0" aria-label="Testimonial 1" aria-selected="true"></button>
+                <button type="button" class="testimonial-dot" data-slide-to="1" aria-label="Testimonial 2" aria-selected="false"></button>
+                <button type="button" class="testimonial-dot" data-slide-to="2" aria-label="Testimonial 3" aria-selected="false"></button>
+              </div>
+              <span class="mono-meta" id="testimonial-counter">01 / 03</span>
             </div>
           </div>
 
           <div class="reel-poster" id="open-reel-poster" data-reveal="scale" data-cursor="PLAY REEL" role="button" tabindex="0" aria-label="Open Vyntra 2026 Showreel">
             <img src="assets/work-video.jpg" alt="Play Vyntra Creative Studio 2026 Showreel" />
             <div class="reel-poster__scrim">
+              <div class="reel-poster__frame" aria-hidden="true"></div>
+              <div class="reel-poster__hud-top" aria-hidden="true">
+                <span class="reel-poster__rec">Showreel</span>
+                <span>2026 Edit</span>
+              </div>
               <span class="reel-poster__play" aria-hidden="true">
-                <svg width="20" height="22" viewBox="0 0 13 14" fill="currentColor" style="margin-left: 3px;"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
+                <svg width="20" height="22" viewBox="0 0 13 14" fill="currentColor"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
               </span>
-              <span class="reel-poster__label">2026 Studio Reel · 01:18</span>
+              <span class="reel-poster__label">Play Studio Reel</span>
+              <div class="reel-poster__hud-bottom" aria-hidden="true">
+                <span>5 Chapters</span>
+                <span>4K · 01:18</span>
+              </div>
             </div>
           </div>
         </div>
@@ -734,9 +809,28 @@
                 <span>hello@vyntrastudio.com</span>
                 <span class="copy-email__status" id="copy-status">Copy</span>
               </button>
-              <p style="font-size: 0.88rem; color: var(--ink-subtle);">
-                Instagram · LinkedIn · Behance · YouTube &nbsp;—&nbsp; <strong style="color: var(--ink-cream); font-weight: 500;">@vyntracreativestudio</strong>
+              <p class="contact-social-line">
+                Instagram · LinkedIn · Behance · YouTube &nbsp;—&nbsp; <strong class="text-cream">@vyntracreativestudio</strong>
               </p>
+            </div>
+
+            <div class="studio-ledger">
+              <div class="ledger-item">
+                <div class="ledger-item__label">Response Time</div>
+                <div class="ledger-item__value">Within 24 Hours</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-item__label">Availability</div>
+                <div class="ledger-item__value">2 Slots Open · Q1 2027</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-item__label">Engagement</div>
+                <div class="ledger-item__value">Projects &amp; Retainers</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-item__label">Timezone</div>
+                <div class="ledger-item__value">IST (GMT+5:30) · Global</div>
+              </div>
             </div>
           </div>
 
@@ -745,38 +839,40 @@
               <div class="field-group">
                 <span class="field-label">Services You Need</span>
                 <div class="chip-select" id="service-chips">
-                  <button type="button" class="chip-btn is-selected" data-value="Designing">Designing</button>
-                  <button type="button" class="chip-btn" data-value="Content">Content</button>
-                  <button type="button" class="chip-btn" data-value="Video">Video</button>
-                  <button type="button" class="chip-btn is-selected" data-value="Branding">Branding</button>
-                  <button type="button" class="chip-btn" data-value="Social Media">Social Media</button>
-                  <button type="button" class="chip-btn" data-value="Website Development">Web Development</button>
+                  <button type="button" class="chip-btn is-selected" data-value="Designing" aria-pressed="true">Designing</button>
+                  <button type="button" class="chip-btn" data-value="Content" aria-pressed="false">Content</button>
+                  <button type="button" class="chip-btn" data-value="Video" aria-pressed="false">Video</button>
+                  <button type="button" class="chip-btn is-selected" data-value="Branding" aria-pressed="true">Branding</button>
+                  <button type="button" class="chip-btn" data-value="Social Media" aria-pressed="false">Social Media</button>
+                  <button type="button" class="chip-btn" data-value="Website Development" aria-pressed="false">Web Development</button>
                 </div>
               </div>
 
               <div class="form-row">
-                <div class="field-group">
-                  <label class="field-label" for="client-name">Your Name</label>
-                  <input class="field-input" type="text" id="client-name" name="name" placeholder="e.g. Rohan Kapoor" required />
+                <div class="field-group" data-field="name">
+                  <label class="field-label" for="client-name">Your Name *</label>
+                  <input class="field-input" type="text" id="client-name" name="name" placeholder="e.g. Rohan Kapoor" autocomplete="name" required />
+                  <span class="field-error" id="error-name">Please enter your name.</span>
                 </div>
-                <div class="field-group">
-                  <label class="field-label" for="client-email">Email Address</label>
-                  <input class="field-input" type="email" id="client-email" name="email" placeholder="you@company.com" required />
+                <div class="field-group" data-field="email">
+                  <label class="field-label" for="client-email">Email Address *</label>
+                  <input class="field-input" type="email" id="client-email" name="email" placeholder="you@company.com" autocomplete="email" required />
+                  <span class="field-error" id="error-email">Please enter a valid email address.</span>
                 </div>
               </div>
 
               <div class="form-row">
                 <div class="field-group">
                   <label class="field-label" for="client-brand">Brand / Company</label>
-                  <input class="field-input" type="text" id="client-brand" name="brand" placeholder="Your company name" />
+                  <input class="field-input" type="text" id="client-brand" name="brand" placeholder="Your company name" autocomplete="organization" />
                 </div>
                 <div class="field-group">
                   <label class="field-label" for="client-budget">Target Investment</label>
                   <select class="field-input" id="client-budget" name="budget">
-                    <option value="Retainer / Monthly" style="background:#2D0E13;">Monthly Retainer</option>
-                    <option value="Growth Launch" style="background:#2D0E13;">Growth Launch Package</option>
-                    <option value="Full Rebrand + Web" style="background:#2D0E13;">Full Rebrand + Website</option>
-                    <option value="Single Campaign" style="background:#2D0E13;">Single Campaign / Project</option>
+                    <option value="Monthly Retainer">Monthly Retainer</option>
+                    <option value="Growth Launch Package">Growth Launch Package</option>
+                    <option value="Full Rebrand + Website">Full Rebrand + Website</option>
+                    <option value="Single Campaign / Project">Single Campaign / Project</option>
                   </select>
                 </div>
               </div>
@@ -786,21 +882,23 @@
                 <textarea class="field-input" id="client-brief" name="brief" placeholder="Share your goals, launch window, or anything inspiring you right now..."></textarea>
               </div>
 
-              <button type="submit" class="btn btn--primary" style="width: 100%;" data-magnetic data-cursor="SEND">
+              <button type="submit" class="btn btn--primary btn--full" data-magnetic data-cursor="SEND">
                 <span class="btn__bg"></span>
                 <span class="btn__text">Send Project Brief</span>
                 <span class="btn__icon" aria-hidden="true">↗</span>
               </button>
+              <p class="form-note">Direct to our creative directors · Zero spam · NDA available on request</p>
             </form>
 
             <div class="form-success" id="form-success" aria-live="polite">
               <div class="form-success__icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
               </div>
-              <h3 style="font-family: var(--font-display); font-size: 1.85rem; color: var(--ink-bright);">Brief Received.</h3>
-              <p style="color: var(--ink-muted); line-height: 1.65;" id="form-success-msg">
+              <h3 class="form-success__title">Brief Received.</h3>
+              <p class="form-success__msg" id="form-success-msg">
                 Thank you for reaching out to Vyntra Creative Studio. Our directors are reviewing your goals and will reply within 24 hours.
               </p>
+              <div class="form-success__summary" id="form-success-summary"></div>
               <button type="button" class="btn btn--ghost btn--sm" id="reset-form-btn">Send Another Inquiry</button>
             </div>
           </div>
@@ -821,6 +919,10 @@
           <p class="footer-blurb">
             A full-spectrum creative house crafting identities, content, films, social engines, and interactive websites for brands that refuse to blend in.
           </p>
+          <div class="footer-status">
+            <span class="status-dot-live" aria-hidden="true"></span>
+            Booking Q1 2027 Projects
+          </div>
         </div>
 
         <div>
@@ -837,12 +939,12 @@
         <div>
           <p class="footer-heading">Services</p>
           <ul class="footer-links">
-            <li><a href="#services">Designing</a></li>
-            <li><a href="#services">Content &amp; Copy</a></li>
-            <li><a href="#services">Video Production</a></li>
-            <li><a href="#services">Branding</a></li>
-            <li><a href="#services">Social Media Management</a></li>
-            <li><a href="#services">Website Development</a></li>
+            <li><a href="#services" data-jump-service="0">Designing</a></li>
+            <li><a href="#services" data-jump-service="1">Content &amp; Copy</a></li>
+            <li><a href="#services" data-jump-service="2">Video Production</a></li>
+            <li><a href="#services" data-jump-service="3">Branding</a></li>
+            <li><a href="#services" data-jump-service="4">Social Media Management</a></li>
+            <li><a href="#services" data-jump-service="5">Website Development</a></li>
           </ul>
         </div>
 
@@ -864,6 +966,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 Vyntra Creative Studio · All Rights Reserved</span>
+        <span id="footer-clock">IST --:--</span>
         <a href="#top" class="back-to-top" data-magnetic data-cursor="TOP">
           Back to Top <span aria-hidden="true">↑</span>
         </a>
@@ -875,7 +978,7 @@
        SLIDE-OVER CASE STUDY DRAWER
        ===================================================================== -->
   <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
-  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
     <div class="case-drawer__top">
       <span class="eyebrow" id="drawer-cat">Case Study</span>
       <button type="button" class="circle-btn" id="drawer-close" aria-label="Close case study">✕</button>
@@ -898,44 +1001,47 @@
       <div class="service-tags" id="drawer-tags"></div>
     </div>
 
-    <button type="button" class="btn btn--primary" id="drawer-inquire-btn" style="margin-top: 1.5rem; width: 100%;" data-magnetic>
+    <button type="button" class="btn btn--primary case-drawer__cta" id="drawer-inquire-btn" data-magnetic>
       <span class="btn__bg"></span>
       <span class="btn__text">Build Something Similar</span>
-      <span class="btn__icon">↗</span>
+      <span class="btn__icon" aria-hidden="true">↗</span>
     </button>
   </aside>
 
   <!-- =====================================================================
        INTERACTIVE SHOWREEL LIGHTBOX MODAL
        ===================================================================== -->
-  <div class="reel-modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Vyntra 2026 Studio Showreel">
+  <div class="reel-modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Vyntra 2026 Studio Showreel" aria-hidden="true">
     <div class="reel-modal__stage">
       <img src="assets/hero-sculpture.jpg" alt="Brand Worlds" class="reel-modal__slide is-active" />
       <img src="assets/work-branding.jpg" alt="Luxury Branding" class="reel-modal__slide" />
-      <img src="assets/work-video.jpg" alt="Cinema & Reels" class="reel-modal__slide" />
-      <img src="assets/work-social.jpg" alt="Social Media & Content" class="reel-modal__slide" />
+      <img src="assets/work-video.jpg" alt="Cinema &amp; Reels" class="reel-modal__slide" />
+      <img src="assets/work-content.jpg" alt="Content Direction" class="reel-modal__slide" />
       <img src="assets/work-web.jpg" alt="Interactive Web" class="reel-modal__slide" />
 
       <div class="reel-modal__hud">
         <div class="reel-modal__top">
-          <img src="assets/vyntra-logo-cream.png" alt="Vyntra" style="height: 26px; width: auto;" />
-          <button type="button" class="circle-btn" id="close-reel-btn" aria-label="Close showreel">✕</button>
+          <img src="assets/vyntra-logo-cream.png" alt="Vyntra" class="reel-modal__brand" />
+          <div class="reel-modal__top-actions">
+            <button type="button" class="circle-btn" id="reel-pause-btn" aria-label="Pause showreel" title="Pause / Resume">❚❚</button>
+            <button type="button" class="circle-btn" id="close-reel-btn" aria-label="Close showreel">✕</button>
+          </div>
         </div>
 
         <div>
           <div class="reel-modal__caption">
             <div>
               <span class="eyebrow" id="reel-scene-index">01 / 05 · SHOWREEL</span>
-              <h3 class="reel-modal__title" id="reel-scene-title">Sculptural Brand Worlds</h3>
+              <h3 class="reel-modal__title" id="reel-scene-title">Sculptural Visual Systems</h3>
             </div>
-            <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-cream);">ESC to close</span>
+            <span class="reel-modal__hint">Click bars to jump · ESC to close</span>
           </div>
           <div class="reel-modal__bars" id="reel-bars">
-            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
-            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
-            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
-            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
-            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
+            <div class="reel-modal__bar" data-reel-index="0" role="button" tabindex="0" aria-label="Jump to scene 1"><div class="reel-modal__bar-track"><div class="reel-modal__bar-fill"></div></div></div>
+            <div class="reel-modal__bar" data-reel-index="1" role="button" tabindex="0" aria-label="Jump to scene 2"><div class="reel-modal__bar-track"><div class="reel-modal__bar-fill"></div></div></div>
+            <div class="reel-modal__bar" data-reel-index="2" role="button" tabindex="0" aria-label="Jump to scene 3"><div class="reel-modal__bar-track"><div class="reel-modal__bar-fill"></div></div></div>
+            <div class="reel-modal__bar" data-reel-index="3" role="button" tabindex="0" aria-label="Jump to scene 4"><div class="reel-modal__bar-track"><div class="reel-modal__bar-fill"></div></div></div>
+            <div class="reel-modal__bar" data-reel-index="4" role="button" tabindex="0" aria-label="Jump to scene 5"><div class="reel-modal__bar-track"><div class="reel-modal__bar-fill"></div></div></div>
           </div>
         </div>
       </div>
