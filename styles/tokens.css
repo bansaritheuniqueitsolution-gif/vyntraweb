@@ -1,0 +1,84 @@
+/* ==========================================================================
+   VYNTRA CREATIVE STUDIO — Design Tokens
+   Sampled directly from the official Vyntra logo:
+   Primary Oxblood: #2D0E13   |   Primary Warm Bone: #DCD2C8
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --bg-void: #160508;
+  --bg-velvet: #1e080c;
+  --bg-oxblood: #2d0e13;
+  --bg-oxblood-elevated: #3a131a;
+  --bg-wine: #561a24;
+  --bg-wine-glow: #7f2a37;
+
+  --surface-cream: #dcd2c8;
+  --surface-cream-soft: #e6ddd4;
+  --surface-cream-warm: #d3c6b9;
+
+  /* Ink & Accents */
+  --ink-cream: #dcd2c8;
+  --ink-bright: #f4ede5;
+  --ink-champagne: #cfa986;
+  --ink-champagne-soft: #e4c8ad;
+  --ink-muted: rgba(220, 210, 200, 0.68);
+  --ink-subtle: rgba(220, 210, 200, 0.44);
+
+  --ink-dark: #2d0e13;
+  --ink-dark-muted: rgba(45, 14, 19, 0.72);
+  --ink-dark-subtle: rgba(45, 14, 19, 0.46);
+
+  /* Borders & Hairlines */
+  --line-dark: rgba(220, 210, 200, 0.14);
+  --line-dark-strong: rgba(220, 210, 200, 0.28);
+  --line-light: rgba(45, 14, 19, 0.14);
+  --line-light-strong: rgba(45, 14, 19, 0.30);
+
+  /* Glass Surfaces */
+  --glass-bg: rgba(34, 10, 14, 0.72);
+  --glass-bg-hover: rgba(58, 19, 26, 0.85);
+  --glass-border: rgba(220, 210, 200, 0.16);
+
+  /* Typography */
+  --font-display: 'Syne', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --fs-display-xl: clamp(3.1rem, 8.8vw, 8.4rem);
+  --fs-display-lg: clamp(2.4rem, 5.6vw, 5.2rem);
+  --fs-display-md: clamp(1.9rem, 3.8vw, 3.6rem);
+  --fs-display-sm: clamp(1.35rem, 2.2vw, 2.1rem);
+  --fs-manifesto: clamp(1.7rem, 3.9vw, 3.65rem);
+  --fs-body-lg: clamp(1.02rem, 1.3vw, 1.24rem);
+  --fs-body: 0.98rem;
+  --fs-sm: 0.84rem;
+  --fs-xs: 0.72rem;
+
+  /* Spacing & Layout */
+  --container-max: 1400px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-py: clamp(5.5rem, 10vw, 10rem);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Motion Curves */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Layers */
+  --z-canvas: 1;
+  --z-content: 10;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 250;
+  --z-grain: 300;
+  --z-cursor: 400;
+  --z-preloader: 500;
+}

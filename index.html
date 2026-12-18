@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vyntra Creative Studio — Branding, Design, Video, Content, Social &amp; Web</title>
+  <meta name="description" content="Vyntra Creative Studio is a multidisciplinary creative agency specializing in Designing, Content, Video Production, Branding, Social Media Marketing &amp; Management, and Website Development." />
+  <meta name="theme-color" content="#2D0E13" />
+  <link rel="icon" type="image/png" href="assets/vyntra-logo-cream.png" />
+
+  <!-- Editorial Typography Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body class="is-locked">
+
+  <!-- Subtle Film Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Custom Magnetic Cursor (Desktop Pointer Devices) -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-ring__label" id="cursor-label"></span>
+  </div>
+
+  <!-- =====================================================================
+       CINEMATIC PRELOADER CURTAIN
+       ===================================================================== -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading Vyntra Creative Studio">
+    <div class="preloader__logo-wrap">
+      <img src="assets/vyntra-logo-cream.png" alt="" class="preloader__logo-ghost" aria-hidden="true" />
+      <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" class="preloader__logo-fill" id="preloader-logo-fill" />
+    </div>
+    <div class="preloader__meta">
+      <div class="preloader__bar">
+        <div class="preloader__bar-fill" id="preloader-bar-fill"></div>
+      </div>
+      <span class="preloader__count" id="preloader-count">00%</span>
+    </div>
+    <p class="preloader__tagline">Design · Content · Video · Branding · Social · Web</p>
+  </div>
+
+  <!-- =====================================================================
+       FLOATING GLASS HEADER
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <a href="#top" class="header-brand" data-cursor="HOME" aria-label="Vyntra Creative Studio Home">
+      <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" />
+    </a>
+
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a href="#manifesto" class="header-nav__link">Studio</a>
+      <a href="#services" class="header-nav__link">Services</a>
+      <a href="#work" class="header-nav__link">Work</a>
+      <a href="#process" class="header-nav__link">Process</a>
+      <a href="#contact" class="header-nav__link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#contact" class="btn btn--primary btn--sm" data-magnetic data-cursor="LET'S TALK">
+        <span class="btn__bg"></span>
+        <span class="btn__text">Start a Project</span>
+        <span class="btn__icon" aria-hidden="true">↗</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__links">
+      <a href="#manifesto" class="mobile-menu__link"><span>01</span> Studio</a>
+      <a href="#services" class="mobile-menu__link"><span>02</span> Services</a>
+      <a href="#work" class="mobile-menu__link"><span>03</span> Work</a>
+      <a href="#process" class="mobile-menu__link"><span>04</span> Process</a>
+      <a href="#contact" class="mobile-menu__link"><span>05</span> Contact</a>
+    </div>
+    <div class="mobile-menu__foot">
+      <p>hello@vyntrastudio.com</p>
+      <p>Creative Direction · Full-Stack Brand Studio</p>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ===================================================================
+         HERO SECTION (OXBLOOD #2D0E13 + FLUID INTERACTIVE CANVAS)
+         =================================================================== -->
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__media-wrap" data-parallax="0.14">
+        <img src="assets/hero-sculpture.jpg" alt="Vyntra abstract liquid glass and bone stone sculpture" class="hero__media" />
+      </div>
+      <div class="hero__vignette" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__top-row" data-hero-reveal>
+          <span class="hero__badge">
+            <span class="eyebrow__dot" style="color: var(--ink-champagne);"></span>
+            Booking Q1 2027 · Creative Studio
+          </span>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="split-line"><span class="split-line__inner delay-1">We craft</span></span>
+          <span class="split-line"><span class="split-line__inner delay-2"><span class="serif-italic">unforgettable</span></span></span>
+          <span class="split-line"><span class="split-line__inner delay-3">brand worlds.</span></span>
+        </h1>
+
+        <div class="hero__sub-grid">
+          <div data-hero-reveal class="delay-3">
+            <p class="hero__lead">
+              <strong>Vyntra Creative Studio</strong> unites <strong>Design</strong>, <strong>Content</strong>, <strong>Video</strong>, <strong>Branding</strong>, <strong>Social Media</strong>, and <strong>Web Development</strong> — turning ambitious companies into cultural icons.
+            </p>
+            <div class="hero__ctas">
+              <a href="#work" class="btn btn--primary" data-magnetic data-cursor="VIEW WORK">
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore Selected Work</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+              <button type="button" class="hero__reel-btn" id="open-reel-hero" data-magnetic data-cursor="PLAY REEL">
+                <span class="hero__reel-icon" aria-hidden="true">
+                  <svg width="13" height="14" viewBox="0 0 13 14" fill="currentColor"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
+                </span>
+                <span>Watch 2026 Showreel</span>
+              </button>
+            </div>
+          </div>
+
+          <a href="#services" class="stamp" data-magnetic data-cursor="SCROLL" aria-label="Scroll to services">
+            <svg class="stamp__svg" viewBox="0 0 140 140">
+              <defs>
+                <path id="stampCircle" d="M 70,70 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0" />
+              </defs>
+              <text>
+                <textPath href="#stampCircle">VYNTRA • CREATIVE STUDIO • SCROLL DOWN • </textPath>
+              </text>
+            </svg>
+            <span class="stamp__center" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="container hero__bottom">
+        <div class="hero__meta-item">
+          <span>Local Studio Time</span>
+          <strong id="studio-clock">--:--:-- IST</strong>
+        </div>
+        <div class="hero__meta-item">
+          <span>6 Core Disciplines</span>
+          <strong>One Cohesive Vision</strong>
+        </div>
+        <div class="scroll-hint">
+          <span>Scroll to Explore</span>
+          <span class="scroll-hint__line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VELOCITY-REACTIVE INFINITE MARQUEE
+         =================================================================== -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Designing <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item"><span class="serif-italic">Content Creation</span> <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item">Video Production <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item"><span class="serif-italic">Brand Identity</span> <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item">Social Media Marketing <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item"><span class="serif-italic">Website Development</span> <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">Designing <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item"><span class="serif-italic">Content Creation</span> <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item">Video Production <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item"><span class="serif-italic">Brand Identity</span> <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item">Social Media Marketing <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+          <span class="marquee-item"><span class="serif-italic">Website Development</span> <svg class="marquee-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.9 9.1L24 12L14.9 14.9L12 24L9.1 14.9L0 12L9.1 9.1L12 0Z"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         MANIFESTO & METRICS (WARM CREAM #DCD2C8)
+         =================================================================== -->
+    <section class="section-cream" id="manifesto">
+      <div class="container">
+        <div class="manifesto__grid">
+          <div>
+            <span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Our Philosophy</span>
+            <p class="manifesto__text" id="manifesto-text">
+              <span class="manifesto__word">Most</span>
+              <span class="manifesto__word">agencies</span>
+              <span class="manifesto__word">hand</span>
+              <span class="manifesto__word">you</span>
+              <span class="manifesto__word">disconnected</span>
+              <span class="manifesto__word">pieces.</span>
+              <span class="manifesto__word is-accent">Vyntra</span>
+              <span class="manifesto__word">builds</span>
+              <span class="manifesto__word">living</span>
+              <span class="manifesto__word">ecosystems</span>
+              <span class="manifesto__word">—</span>
+              <span class="manifesto__word">where</span>
+              <span class="manifesto__word is-accent">bold</span>
+              <span class="manifesto__word is-accent">design,</span>
+              <span class="manifesto__word">cinematic</span>
+              <span class="manifesto__word">storytelling,</span>
+              <span class="manifesto__word">always-on</span>
+              <span class="manifesto__word">social</span>
+              <span class="manifesto__word">energy,</span>
+              <span class="manifesto__word">and</span>
+              <span class="manifesto__word">fluid</span>
+              <span class="manifesto__word">web</span>
+              <span class="manifesto__word">craft</span>
+              <span class="manifesto__word">move</span>
+              <span class="manifesto__word">as</span>
+              <span class="manifesto__word is-accent">one</span>
+              <span class="manifesto__word is-accent">signal.</span>
+            </p>
+          </div>
+
+          <aside class="manifesto__aside" data-reveal="scale">
+            <div class="manifesto__card" data-cursor="STUDIO">
+              <img src="assets/work-branding.jpg" alt="Vyntra Creative Studio branding and packaging direction" />
+              <div class="manifesto__card-badge">
+                <div>
+                  <span>Studio Identity</span>
+                  <div>Tactile Luxury Meets Digital Motion</div>
+                </div>
+                <img src="assets/vyntra-logo-cream.png" alt="Vyntra mark" style="height: 20px; width: auto;" />
+              </div>
+            </div>
+            <p class="manifesto__note">
+              From your very first visual sketch to viral reels, daily social management, and custom-coded websites — every frame, word, and interaction stays obsessively cohesive.
+            </p>
+          </aside>
+        </div>
+
+        <div class="stats-strip" data-reveal>
+          <div class="stat-item">
+            <div class="stat-item__value"><span data-count="6">0</span></div>
+            <div class="stat-item__label">Integrated Disciplines</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__value"><span data-count="120">0</span>+</div>
+            <div class="stat-item__label">Campaigns &amp; Launches</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__value"><span data-count="4.8" data-decimals="1">0</span>×</div>
+            <div class="stat-item__label">Avg. Social Growth Lift</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-item__value"><span data-count="98">0</span>%</div>
+            <div class="stat-item__label">Client Retention Rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         INTERACTIVE 6-SERVICE SHOWCASE (DARK OXBLOOD #2D0E13)
+         =================================================================== -->
+    <section class="section-dark" id="services">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> What We Do</span>
+            <h2 class="section-title">
+              Six disciplines,<br />
+              <span class="serif-italic" style="color: var(--ink-champagne-soft);">infinite</span> momentum.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Hover or click any capability to preview our creative craft, deliverables, and how each service connects to grow your brand.
+          </p>
+        </div>
+
+        <div class="services-layout">
+          <div class="services-list" id="services-list">
+
+            <!-- 01 Designing -->
+            <article class="service-row is-active" data-service-index="0" data-cursor="EXPLORE">
+              <div class="service-row__head">
+                <span class="service-row__num">01</span>
+                <h3 class="service-row__title">Designing</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Thumb-stopping visual systems engineered with editorial precision — from packaging and pitch decks to digital campaigns, UI/UX interfaces, and print collateral that demand attention.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Graphic Design</span>
+                    <span class="service-tag">UI / UX</span>
+                    <span class="service-tag">Packaging</span>
+                    <span class="service-tag">Editorial Print</span>
+                    <span class="service-tag">Campaign Key Visuals</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 Content -->
+            <article class="service-row" data-service-index="1" data-cursor="EXPLORE">
+              <div class="service-row__head">
+                <span class="service-row__num">02</span>
+                <h3 class="service-row__title">Content</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Sharp creative direction, scroll-stopping photography, brand storytelling, and conversion-ready copywriting tailored to turn casual scrollers into devoted buyers.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Creative Direction</span>
+                    <span class="service-tag">Copywriting</span>
+                    <span class="service-tag">Product Shoots</span>
+                    <span class="service-tag">Campaign Concepts</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 Video -->
+            <article class="service-row" data-service-index="2" data-cursor="EXPLORE">
+              <div class="service-row__head">
+                <span class="service-row__num">03</span>
+                <h3 class="service-row__title">Video</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    High-impact commercial films, kinetic motion graphics, vertical reels, and sound-designed edits crafted to hook viewers in the first 1.5 seconds and linger long after.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Reels &amp; Shorts</span>
+                    <span class="service-tag">Brand Films</span>
+                    <span class="service-tag">Motion Graphics</span>
+                    <span class="service-tag">Post-Production</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 Branding -->
+            <article class="service-row" data-service-index="3" data-cursor="EXPLORE">
+              <div class="service-row__head">
+                <span class="service-row__num">04</span>
+                <h3 class="service-row__title">Branding</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Strategic positioning, distinctive logos, bespoke typography, color architecture, and comprehensive brand books that make your company unmistakable in a crowded market.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Brand Strategy</span>
+                    <span class="service-tag">Logo &amp; Wordmark</span>
+                    <span class="service-tag">Visual Identity</span>
+                    <span class="service-tag">Brand Guidelines</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05 Social Media Marketing / Management -->
+            <article class="service-row" data-service-index="4" data-cursor="EXPLORE">
+              <div class="service-row__head">
+                <span class="service-row__num">05</span>
+                <h3 class="service-row__title">Social Media Marketing &amp; Management</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Full-funnel social engines — monthly content calendars, daily community management, trend execution, creator collaborations, paid ad scaling, and transparent analytics reporting.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Account Management</span>
+                    <span class="service-tag">Paid Campaigns</span>
+                    <span class="service-tag">Community Growth</span>
+                    <span class="service-tag">Analytics &amp; Strategy</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 06 Website Development -->
+            <article class="service-row" data-service-index="5" data-cursor="EXPLORE">
+              <div class="service-row__head">
+                <span class="service-row__num">06</span>
+                <h3 class="service-row__title">Website Development</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Award-caliber, motion-rich, blazing-fast websites engineered for conversion — custom marketing flagships, interactive portfolios, e-commerce stores, and seamless CMS setups.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Custom Code</span>
+                    <span class="service-tag">Interactive Motion</span>
+                    <span class="service-tag">E-Commerce</span>
+                    <span class="service-tag">SEO &amp; Speed</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Sticky Floating Visual Preview -->
+          <div class="services-preview" data-reveal="scale">
+            <div class="services-preview__media">
+              <img src="assets/work-design.jpg" alt="Designing showcase" class="services-preview__img is-active" data-preview-img="0" />
+              <img src="assets/work-social.jpg" alt="Content showcase" class="services-preview__img" data-preview-img="1" />
+              <img src="assets/work-video.jpg" alt="Video production showcase" class="services-preview__img" data-preview-img="2" />
+              <img src="assets/work-branding.jpg" alt="Branding showcase" class="services-preview__img" data-preview-img="3" />
+              <img src="assets/work-social.jpg" alt="Social media marketing showcase" class="services-preview__img" data-preview-img="4" />
+              <img src="assets/work-web.jpg" alt="Website development showcase" class="services-preview__img" data-preview-img="5" />
+              <div class="services-preview__overlay"></div>
+              <span class="services-preview__badge" id="preview-badge">01 / DESIGNING</span>
+            </div>
+            <div class="services-preview__content">
+              <h3 class="services-preview__heading" id="preview-heading">Editorial Graphic &amp; UI Systems</h3>
+              <p class="services-preview__copy" id="preview-copy">
+                Sharp typography, modular design libraries, and memorable visual storytelling built to scale effortlessly across print and digital.
+              </p>
+              <div class="services-preview__foot">
+                <span class="services-preview__metric" id="preview-metric">Avg. Turnaround: 5–10 Days</span>
+                <button type="button" class="btn btn--primary btn--sm" id="preview-cta" data-service-target="Designing" data-magnetic>
+                  <span class="btn__bg"></span>
+                  <span class="btn__text">Book Service</span>
+                  <span class="btn__icon">↗</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SELECTED WORK — FILTERABLE ASYMMETRIC GALLERY
+         =================================================================== -->
+    <section class="section-velvet" id="work">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> Selected Work</span>
+            <h2 class="section-title">
+              Proof in every <span class="serif-italic" style="color: var(--ink-champagne-soft);">pixel</span><br />
+              &amp; frame.
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="branding">Branding</button>
+            <button type="button" class="filter-pill" data-filter="design">Design</button>
+            <button type="button" class="filter-pill" data-filter="video">Video</button>
+            <button type="button" class="filter-pill" data-filter="social">Content &amp; Social</button>
+            <button type="button" class="filter-pill" data-filter="web">Web Dev</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="work-grid">
+
+          <article class="work-card" data-category="branding design" data-case="maison-velour" data-tilt data-cursor="VIEW CASE">
+            <div class="work-card__spotlight"></div>
+            <div class="work-card__media">
+              <img src="assets/work-branding.jpg" alt="Maison Velour Luxury Fragrance Rebrand" class="work-card__img" />
+              <span class="work-card__year">2026</span>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__cat">Branding · Packaging Design</div>
+                <h3 class="work-card__title">Maison Velour</h3>
+                <p class="work-card__summary">Full identity system, custom embossed packaging &amp; launch lookbook.</p>
+              </div>
+              <span class="work-card__btn" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="video" data-case="nocturne-film" data-tilt data-cursor="VIEW CASE">
+            <div class="work-card__spotlight"></div>
+            <div class="work-card__media">
+              <img src="assets/work-video.jpg" alt="Nocturne Studio Commercial Film Series" class="work-card__img" />
+              <span class="work-card__year">2026</span>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__cat">Video Production · Motion</div>
+                <h3 class="work-card__title">Nocturne Cinema Campaign</h3>
+                <p class="work-card__summary">Hero launch film, 24 vertical reels &amp; sonic identity package.</p>
+              </div>
+              <span class="work-card__btn" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="web design" data-case="kinetik-flagship" data-tilt data-cursor="VIEW CASE">
+            <div class="work-card__spotlight"></div>
+            <div class="work-card__media">
+              <img src="assets/work-web.jpg" alt="Kinetik Interactive Flagship Website" class="work-card__img" />
+              <span class="work-card__year">2026</span>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__cat">Website Development · UI/UX</div>
+                <h3 class="work-card__title">Aurelia Digital Flagship</h3>
+                <p class="work-card__summary">Custom motion-first web platform with 99 Lighthouse performance.</p>
+              </div>
+              <span class="work-card__btn" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="social content" data-case="solis-social" data-tilt data-cursor="VIEW CASE">
+            <div class="work-card__spotlight"></div>
+            <div class="work-card__media">
+              <img src="assets/work-social.jpg" alt="Solis Lifestyle Content and Social Growth" class="work-card__img" />
+              <span class="work-card__year">2026</span>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__cat">Content · Social Management</div>
+                <h3 class="work-card__title">Solis Collective</h3>
+                <p class="work-card__summary">Monthly editorial direction, reels &amp; paid social scaling to 5.4× ROAS.</p>
+              </div>
+              <span class="work-card__btn" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="design branding" data-case="atelier-print" data-tilt data-cursor="VIEW CASE">
+            <div class="work-card__spotlight"></div>
+            <div class="work-card__media">
+              <img src="assets/work-design.jpg" alt="Atelier Print and Editorial Collateral" class="work-card__img" />
+              <span class="work-card__year">2025</span>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__cat">Designing · Print &amp; Collateral</div>
+                <h3 class="work-card__title">Atelier Editions</h3>
+                <p class="work-card__summary">Tactile monograph books, stationery suite &amp; campaign identity.</p>
+              </div>
+              <span class="work-card__btn" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="branding video web" data-case="vyntra-lab" data-tilt data-cursor="VIEW CASE">
+            <div class="work-card__spotlight"></div>
+            <div class="work-card__media">
+              <img src="assets/hero-sculpture.jpg" alt="Lumen Sculptural 3D Identity & Launch" class="work-card__img" />
+              <span class="work-card__year">2026</span>
+            </div>
+            <div class="work-card__body">
+              <div>
+                <div class="work-card__cat">Branding · Video · Web</div>
+                <h3 class="work-card__title">Obsidian Object Lab</h3>
+                <p class="work-card__summary">3D visual language, teaser films &amp; immersive product drop site.</p>
+              </div>
+              <span class="work-card__btn" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         STUDIO PROCESS TIMELINE (WARM CREAM #DCD2C8)
+         =================================================================== -->
+    <section class="section-cream" id="process">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> How We Work</span>
+            <h2 class="section-title section-title--dark">
+              Clarity before<br />
+              <span class="serif-italic" style="color: var(--bg-wine);">spectacle.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle section-subtitle--dark">
+            A calm, high-velocity four-phase rhythm designed so you always know what is shipping next — without agency fluff.
+          </p>
+        </div>
+
+        <div class="process-grid" id="process-grid">
+          <div class="process-spine" aria-hidden="true">
+            <div class="process-spine__fill" id="process-spine-fill"></div>
+          </div>
+
+          <div class="process-step is-active" data-reveal>
+            <div class="process-step__node">01</div>
+            <h3 class="process-step__title">Discover</h3>
+            <p class="process-step__desc">We immerse ourselves in your brand DNA, audience psyche, competitors, and growth targets to uncover your sharpest angle.</p>
+            <div class="process-step__deliver">Audit · Insights · Kickoff</div>
+          </div>
+
+          <div class="process-step delay-1" data-reveal>
+            <div class="process-step__node">02</div>
+            <h3 class="process-step__title">Define</h3>
+            <p class="process-step__desc">Creative moodboards, positioning scripts, content pillars, and technical wireframes lock in the visual direction before production begins.</p>
+            <div class="process-step__deliver">Strategy · Art Direction</div>
+          </div>
+
+          <div class="process-step delay-2" data-reveal>
+            <div class="process-step__node">03</div>
+            <h3 class="process-step__title">Craft</h3>
+            <p class="process-step__desc">Our designers, filmmakers, writers, and developers build every touchpoint under one roof with obsessive polish and motion craft.</p>
+            <div class="process-step__deliver">Design · Film · Dev</div>
+          </div>
+
+          <div class="process-step delay-3" data-reveal>
+            <div class="process-step__node">04</div>
+            <h3 class="process-step__title">Amplify</h3>
+            <p class="process-step__desc">We launch, manage your social presence, iterate with live data, and continuously scale awareness, community, and revenue.</p>
+            <div class="process-step__deliver">Launch · Social · Scale</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CLIENT VOICES & SHOWREEL POSTER (DARK OXBLOOD #2D0E13)
+         =================================================================== -->
+    <section class="section-dark" id="voices">
+      <div class="container">
+        <div class="testimonials-wrap">
+          <div data-reveal>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> Client Voices</span>
+
+            <div class="testimonial-stage" id="testimonial-stage" style="margin-top: 2rem;">
+              <blockquote class="testimonial-slide is-active">
+                <p class="testimonial-quote">
+                  “Vyntra completely transformed how the market sees us. Our new identity, reels, and website doubled inbound inquiries in under six weeks.”
+                </p>
+                <footer class="testimonial-author">
+                  <span class="testimonial-avatar">AR</span>
+                  <div>
+                    <div class="testimonial-name">Aanya Rao</div>
+                    <div class="testimonial-role">Founder · Maison Velour</div>
+                  </div>
+                </footer>
+              </blockquote>
+
+              <blockquote class="testimonial-slide">
+                <p class="testimonial-quote">
+                  “Finally a single team where branding, social content, video editing, and web dev actually speak the exact same visual language.”
+                </p>
+                <footer class="testimonial-author">
+                  <span class="testimonial-avatar">KM</span>
+                  <div>
+                    <div class="testimonial-name">Kabir Mehta</div>
+                    <div class="testimonial-role">Co-Founder · Solis Collective</div>
+                  </div>
+                </footer>
+              </blockquote>
+
+              <blockquote class="testimonial-slide">
+                <p class="testimonial-quote">
+                  “Every deliverable arrived ahead of schedule and felt like it belonged in a design annual. Our website conversion jumped 3.2× overnight.”
+                </p>
+                <footer class="testimonial-author">
+                  <span class="testimonial-avatar">NS</span>
+                  <div>
+                    <div class="testimonial-name">Nisha Sharma</div>
+                    <div class="testimonial-role">Head of Growth · Aurelia Labs</div>
+                  </div>
+                </footer>
+              </blockquote>
+            </div>
+
+            <div class="testimonial-controls">
+              <button type="button" class="circle-btn" id="prev-testimonial" aria-label="Previous testimonial" data-cursor="PREV">←</button>
+              <button type="button" class="circle-btn" id="next-testimonial" aria-label="Next testimonial" data-cursor="NEXT">→</button>
+              <div class="testimonial-progress" aria-hidden="true">
+                <div class="testimonial-progress__fill" id="testimonial-progress-fill"></div>
+              </div>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-subtle);" id="testimonial-counter">01 / 03</span>
+            </div>
+          </div>
+
+          <div class="reel-poster" id="open-reel-poster" data-reveal="scale" data-cursor="PLAY REEL" role="button" tabindex="0" aria-label="Open Vyntra 2026 Showreel">
+            <img src="assets/work-video.jpg" alt="Play Vyntra Creative Studio 2026 Showreel" />
+            <div class="reel-poster__scrim">
+              <span class="reel-poster__play" aria-hidden="true">
+                <svg width="20" height="22" viewBox="0 0 13 14" fill="currentColor" style="margin-left: 3px;"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
+              </span>
+              <span class="reel-poster__label">2026 Studio Reel · 01:18</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT / PROJECT INQUIRY SECTION
+         =================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div data-reveal>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> Start a Conversation</span>
+            <h2 class="contact-title">
+              Ready to build<br />
+              something <span class="serif-italic">iconic?</span>
+            </h2>
+            <p class="contact-desc">
+              Tell us about your goals, pick the services you need, and we'll respond within 24 hours with a crisp creative roadmap and timeline.
+            </p>
+
+            <div class="contact-direct">
+              <button type="button" class="copy-email" id="copy-email-btn" data-cursor="COPY">
+                <span>hello@vyntrastudio.com</span>
+                <span class="copy-email__status" id="copy-status">Copy</span>
+              </button>
+              <p style="font-size: 0.88rem; color: var(--ink-subtle);">
+                Instagram · LinkedIn · Behance · YouTube &nbsp;—&nbsp; <strong style="color: var(--ink-cream); font-weight: 500;">@vyntracreativestudio</strong>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card" data-reveal="scale">
+            <form id="inquiry-form" novalidate>
+              <div class="field-group">
+                <span class="field-label">Services You Need</span>
+                <div class="chip-select" id="service-chips">
+                  <button type="button" class="chip-btn is-selected" data-value="Designing">Designing</button>
+                  <button type="button" class="chip-btn" data-value="Content">Content</button>
+                  <button type="button" class="chip-btn" data-value="Video">Video</button>
+                  <button type="button" class="chip-btn is-selected" data-value="Branding">Branding</button>
+                  <button type="button" class="chip-btn" data-value="Social Media">Social Media</button>
+                  <button type="button" class="chip-btn" data-value="Website Development">Web Development</button>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label class="field-label" for="client-name">Your Name</label>
+                  <input class="field-input" type="text" id="client-name" name="name" placeholder="e.g. Rohan Kapoor" required />
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="client-email">Email Address</label>
+                  <input class="field-input" type="email" id="client-email" name="email" placeholder="you@company.com" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label class="field-label" for="client-brand">Brand / Company</label>
+                  <input class="field-input" type="text" id="client-brand" name="brand" placeholder="Your company name" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="client-budget">Target Investment</label>
+                  <select class="field-input" id="client-budget" name="budget">
+                    <option value="Retainer / Monthly" style="background:#2D0E13;">Monthly Retainer</option>
+                    <option value="Growth Launch" style="background:#2D0E13;">Growth Launch Package</option>
+                    <option value="Full Rebrand + Web" style="background:#2D0E13;">Full Rebrand + Website</option>
+                    <option value="Single Campaign" style="background:#2D0E13;">Single Campaign / Project</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="client-brief">Project Brief</label>
+                <textarea class="field-input" id="client-brief" name="brief" placeholder="Share your goals, launch window, or anything inspiring you right now..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width: 100%;" data-magnetic data-cursor="SEND">
+                <span class="btn__bg"></span>
+                <span class="btn__text">Send Project Brief</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </button>
+            </form>
+
+            <div class="form-success" id="form-success" aria-live="polite">
+              <div class="form-success__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <h3 style="font-family: var(--font-display); font-size: 1.85rem; color: var(--ink-bright);">Brief Received.</h3>
+              <p style="color: var(--ink-muted); line-height: 1.65;" id="form-success-msg">
+                Thank you for reaching out to Vyntra Creative Studio. Our directors are reviewing your goals and will reply within 24 hours.
+              </p>
+              <button type="button" class="btn btn--ghost btn--sm" id="reset-form-btn">Send Another Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       MONUMENTAL EDITORIAL FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-heading">Vyntra Creative Studio</p>
+          <p class="footer-blurb">
+            A full-spectrum creative house crafting identities, content, films, social engines, and interactive websites for brands that refuse to blend in.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#manifesto">Philosophy</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">Services</p>
+          <ul class="footer-links">
+            <li><a href="#services">Designing</a></li>
+            <li><a href="#services">Content &amp; Copy</a></li>
+            <li><a href="#services">Video Production</a></li>
+            <li><a href="#services">Branding</a></li>
+            <li><a href="#services">Social Media Management</a></li>
+            <li><a href="#services">Website Development</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">Connect</p>
+          <ul class="footer-links">
+            <li><a href="#contact">Start a Project</a></li>
+            <li><a href="mailto:hello@vyntrastudio.com">hello@vyntrastudio.com</a></li>
+            <li><a href="#contact">Instagram ↗</a></li>
+            <li><a href="#contact">LinkedIn ↗</a></li>
+            <li><a href="#contact">Behance ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" data-reveal="fade">
+        <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" />
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Vyntra Creative Studio · All Rights Reserved</span>
+        <a href="#top" class="back-to-top" data-magnetic data-cursor="TOP">
+          Back to Top <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       SLIDE-OVER CASE STUDY DRAWER
+       ===================================================================== -->
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="case-drawer__top">
+      <span class="eyebrow" id="drawer-cat">Case Study</span>
+      <button type="button" class="circle-btn" id="drawer-close" aria-label="Close case study">✕</button>
+    </div>
+    <img src="" alt="" class="case-drawer__img" id="drawer-img" />
+    <h3 class="case-drawer__title" id="drawer-title"></h3>
+
+    <div class="case-drawer__stats" id="drawer-stats"></div>
+
+    <div class="case-drawer__block">
+      <h4>The Brief</h4>
+      <p id="drawer-challenge"></p>
+    </div>
+    <div class="case-drawer__block">
+      <h4>Our Approach</h4>
+      <p id="drawer-approach"></p>
+    </div>
+    <div class="case-drawer__block">
+      <h4>Deliverables</h4>
+      <div class="service-tags" id="drawer-tags"></div>
+    </div>
+
+    <button type="button" class="btn btn--primary" id="drawer-inquire-btn" style="margin-top: 1.5rem; width: 100%;" data-magnetic>
+      <span class="btn__bg"></span>
+      <span class="btn__text">Build Something Similar</span>
+      <span class="btn__icon">↗</span>
+    </button>
+  </aside>
+
+  <!-- =====================================================================
+       INTERACTIVE SHOWREEL LIGHTBOX MODAL
+       ===================================================================== -->
+  <div class="reel-modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Vyntra 2026 Studio Showreel">
+    <div class="reel-modal__stage">
+      <img src="assets/hero-sculpture.jpg" alt="Brand Worlds" class="reel-modal__slide is-active" />
+      <img src="assets/work-branding.jpg" alt="Luxury Branding" class="reel-modal__slide" />
+      <img src="assets/work-video.jpg" alt="Cinema & Reels" class="reel-modal__slide" />
+      <img src="assets/work-social.jpg" alt="Social Media & Content" class="reel-modal__slide" />
+      <img src="assets/work-web.jpg" alt="Interactive Web" class="reel-modal__slide" />
+
+      <div class="reel-modal__hud">
+        <div class="reel-modal__top">
+          <img src="assets/vyntra-logo-cream.png" alt="Vyntra" style="height: 26px; width: auto;" />
+          <button type="button" class="circle-btn" id="close-reel-btn" aria-label="Close showreel">✕</button>
+        </div>
+
+        <div>
+          <div class="reel-modal__caption">
+            <div>
+              <span class="eyebrow" id="reel-scene-index">01 / 05 · SHOWREEL</span>
+              <h3 class="reel-modal__title" id="reel-scene-title">Sculptural Brand Worlds</h3>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-cream);">ESC to close</span>
+          </div>
+          <div class="reel-modal__bars" id="reel-bars">
+            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
+            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
+            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
+            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
+            <div class="reel-modal__bar"><div class="reel-modal__bar-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/motion.js" defer></script>
+</body>
+</html>
