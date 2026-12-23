@@ -15,6 +15,7 @@
 
   <link rel="stylesheet" href="styles/tokens.css" />
   <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
 </head>
 <body class="is-locked">
 
@@ -60,15 +61,29 @@
 
     <nav class="header-nav" aria-label="Primary Navigation">
       <a href="#top" class="header-nav__link is-active">Home</a>
-      <a href="#services" class="header-nav__link">Services</a>
-      <a href="#work" class="header-nav__link">Portfolio</a>
-      <a href="#pricing" class="header-nav__link">Pricing</a>
-      <a href="#contact" class="header-nav__link">Contact</a>
-      <a href="#manifesto" class="header-nav__link">About</a>
+      <div class="nav-dropdown" data-nav-dropdown>
+        <button type="button" class="header-nav__link nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+          <span>Services</span>
+          <svg class="nav-dropdown__chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="nav-dropdown__menu" role="menu">
+          <a href="services.html#seo" class="nav-dropdown__item" role="menuitem"><span>01</span> SEO &amp; Organic Growth</a>
+          <a href="services.html#ppc" class="nav-dropdown__item" role="menuitem"><span>02</span> PPC &amp; Meta Ads</a>
+          <a href="services.html#social" class="nav-dropdown__item" role="menuitem"><span>03</span> Social Media Marketing</a>
+          <a href="services.html#web" class="nav-dropdown__item" role="menuitem"><span>04</span> Website Design &amp; Dev</a>
+          <a href="services.html#branding" class="nav-dropdown__item" role="menuitem"><span>05</span> Branding &amp; Design</a>
+          <a href="services.html#video" class="nav-dropdown__item" role="menuitem"><span>06</span> Video Editing &amp; Production</a>
+          <a href="services.html#content" class="nav-dropdown__item" role="menuitem"><span>07</span> Content &amp; Wedding Content</a>
+          <a href="services.html#ecommerce" class="nav-dropdown__item" role="menuitem"><span>08</span> E-Commerce &amp; Influencers</a>
+          <a href="services.html" class="nav-dropdown__all" role="menuitem">View All Services ↗</a>
+        </div>
+      </div>
+      <a href="about.html" class="header-nav__link">About</a>
+      <a href="contact.html" class="header-nav__link">Contact</a>
     </nav>
 
     <div class="header-actions">
-      <a href="#contact" class="btn btn--primary btn--sm" data-magnetic data-cursor="LET'S TALK">
+      <a href="contact.html" class="btn btn--primary btn--sm" data-magnetic data-cursor="LET'S TALK">
         <span class="btn__bg"></span>
         <span class="btn__text">Start a Project</span>
         <span class="btn__icon" aria-hidden="true">↗</span>
@@ -84,11 +99,9 @@
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <div class="mobile-menu__links">
       <a href="#top" class="mobile-menu__link"><span>01</span> Home</a>
-      <a href="#services" class="mobile-menu__link"><span>02</span> Services</a>
-      <a href="#work" class="mobile-menu__link"><span>03</span> Portfolio</a>
-      <a href="#pricing" class="mobile-menu__link"><span>04</span> Pricing</a>
-      <a href="#contact" class="mobile-menu__link"><span>05</span> Contact</a>
-      <a href="#manifesto" class="mobile-menu__link"><span>06</span> About</a>
+      <a href="services.html" class="mobile-menu__link"><span>02</span> Services</a>
+      <a href="about.html" class="mobile-menu__link"><span>03</span> About</a>
+      <a href="contact.html" class="mobile-menu__link"><span>04</span> Contact</a>
     </div>
     <div class="mobile-menu__foot">
       <p>hello@vyntrastudio.com</p>
@@ -99,81 +112,61 @@
   <main id="top">
 
     <!-- ===================================================================
-         HERO SECTION (OXBLOOD #2D0E13 + FLUID INTERACTIVE CANVAS)
+         HERO SECTION — CLEAN EDITORIAL STAGE (FITS ABOVE THE FOLD)
          =================================================================== -->
-    <section class="hero" id="hero">
-      <canvas id="hero-canvas" aria-hidden="true"></canvas>
-      <div class="hero__grid-lines" aria-hidden="true"></div>
-
+    <section class="hero hero--editorial" id="hero">
       <div class="hero__media-wrap hero__bg-full" data-parallax="0.12">
         <img src="assets/hero-bg.jpg" alt="Draped oxblood velvet silk and smoked champagne glass backdrop" class="hero__media" />
       </div>
-      <div class="hero__vignette" aria-hidden="true"></div>
+      <div class="hero__vignette hero__vignette--clean" aria-hidden="true"></div>
 
-      <div class="container hero__inner">
-        <div class="hero__top-row" data-hero-reveal>
-          <span class="hero__badge">
-            <span class="eyebrow__dot"></span>
-            Booking Q1 2027 · Creative Studio
-          </span>
-          <span class="hero__location-tag">India · Working Worldwide</span>
-        </div>
+      <div class="container hero-ed__main">
+        <div class="hero-ed__content">
+          <p class="hero-ed__eyebrow" data-hero-reveal>
+            <span class="status-dot-live" aria-hidden="true"></span>
+            <span>Digital Marketing &amp; Creative Agency</span>
+          </p>
 
-        <h1 class="hero__title" id="hero-title">
-          <span class="split-line"><span class="split-line__inner delay-1">We craft</span></span>
-          <span class="split-line"><span class="split-line__inner delay-2"><span class="serif-italic">unforgettable</span></span></span>
-          <span class="split-line"><span class="split-line__inner delay-3">brand worlds.</span></span>
-        </h1>
+          <h1 class="hero-ed__title" id="hero-title">
+            <span class="split-line"><span class="split-line__inner delay-1">Turning business goals</span></span>
+            <span class="split-line"><span class="split-line__inner delay-2">into <span class="serif-italic">measurable growth.</span></span></span>
+          </h1>
 
-        <div class="hero__sub-grid">
-          <div data-hero-reveal class="delay-3">
-            <p class="hero__lead">
-              <strong>Vyntra Creative Studio</strong> unites <strong>Design</strong>, <strong>Content</strong>, <strong>Video</strong>, <strong>Branding</strong>, <strong>Social Media</strong>, and <strong>Web Development</strong> — turning ambitious companies into cultural icons.
-            </p>
-            <div class="hero__ctas">
-              <a href="#work" class="btn btn--primary" data-magnetic data-cursor="VIEW WORK">
-                <span class="btn__bg"></span>
-                <span class="btn__text">Explore Selected Work</span>
-                <span class="btn__icon" aria-hidden="true">↗</span>
-              </a>
-              <button type="button" class="hero__reel-btn" id="open-reel-hero" data-magnetic data-cursor="PLAY REEL">
-                <span class="hero__reel-icon" aria-hidden="true">
-                  <svg width="12" height="14" viewBox="0 0 13 14" fill="currentColor"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
-                </span>
-                <span>Watch 2026 Showreel</span>
-              </button>
-            </div>
+          <p class="hero-ed__lead delay-3" data-hero-reveal>
+            Helping ambitious brands scale online through SEO, Meta &amp; PPC advertising, social media, branding, video production, and <strong>72-hour website delivery</strong>.
+          </p>
+
+          <div class="hero-ed__actions delay-4" data-hero-reveal>
+            <a href="contact.html" class="btn btn--primary" data-magnetic data-cursor="CONSULT">
+              <span class="btn__bg"></span>
+              <span class="btn__text">Get a Free Consultation</span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+            <a href="services.html" class="btn btn--ghost" data-magnetic data-cursor="EXPLORE">
+              <span class="btn__bg"></span>
+              <span class="btn__text">Explore Services</span>
+              <span class="btn__icon" aria-hidden="true">→</span>
+            </a>
+            <button type="button" class="hero-ed__reel" id="open-reel-hero" data-cursor="PLAY">
+              <span class="hero-ed__reel-dot" aria-hidden="true">
+                <svg width="9" height="10" viewBox="0 0 13 14" fill="currentColor"><path d="M12.2 6.13a1 1 0 0 1 0 1.74L2.05 13.73A1 1 0 0 1 .55 12.86V1.14A1 1 0 0 1 2.05.27L12.2 6.13Z"/></svg>
+              </span>
+              <span>Showreel</span>
+            </button>
           </div>
-
-          <a href="#services" class="stamp" data-magnetic data-cursor="SCROLL" aria-label="Scroll to services">
-            <svg class="stamp__svg" viewBox="0 0 140 140">
-              <defs>
-                <path id="stampCircle" d="M 70,70 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0" />
-              </defs>
-              <text>
-                <textPath href="#stampCircle">VYNTRA • CREATIVE STUDIO • SCROLL DOWN • </textPath>
-              </text>
-            </svg>
-            <span class="stamp__center" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            </span>
-          </a>
         </div>
       </div>
 
-      <div class="container hero__bottom">
-        <div class="hero__meta-item">
+      <div class="container hero-ed__bar" data-hero-reveal>
+        <div class="hero-ed__metrics">
+          <a href="services.html#seo" class="hero-ed__chip">SEO &amp; Organic Growth</a>
+          <a href="services.html#ppc" class="hero-ed__chip">Performance Marketing</a>
+          <a href="services.html#web" class="hero-ed__chip">72-Hour Websites</a>
+          <a href="services.html#branding" class="hero-ed__chip">Branding &amp; Video</a>
+        </div>
+        <div class="hero-ed__clock">
           <span class="status-dot-live" aria-hidden="true"></span>
-          <span>Local Studio Time</span>
           <strong id="studio-clock">--:--:-- IST</strong>
-        </div>
-        <div class="hero__meta-item">
-          <span>6 Core Disciplines</span>
-          <strong>One Cohesive Vision</strong>
-        </div>
-        <div class="scroll-hint">
-          <span>Scroll to Explore</span>
-          <span class="scroll-hint__line"></span>
         </div>
       </div>
     </section>
@@ -597,9 +590,9 @@
         <div class="advantage-grid">
           <article class="adv-card" data-reveal>
             <span class="adv-card__num">01 // SPEED</span>
-            <h3 class="adv-card__title">Rapid Execution</h3>
+            <h3 class="adv-card__title">72-Hour Website Delivery</h3>
             <p class="adv-card__desc">
-              Lean production cycles mean quick turnaround times on content shoots, design revisions, and web updates without cutting corners.
+              Focused lean sprints deliver launch-ready business websites in just 72 hours, plus rapid turnaround on content shoots, edits, and design updates.
             </p>
           </article>
 
@@ -642,153 +635,6 @@
               No endless account-manager chains. Work directly with the designers, editors, strategists, and developers crafting your brand every day.
             </p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         SELECTED WORK — FILTERABLE ASYMMETRIC GALLERY
-         =================================================================== -->
-    <section class="section-velvet" id="work">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <div>
-            <span class="eyebrow"><span class="eyebrow__dot"></span> Selected Work</span>
-            <h2 class="section-title">
-              Proof in every <span class="serif-italic text-champagne">pixel</span><br />
-              &amp; frame.
-            </h2>
-          </div>
-
-          <div class="work-controls">
-            <span class="work-count" id="work-count">Showing 06 of 06 Projects</span>
-            <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
-              <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-              <button type="button" class="filter-pill" data-filter="branding" role="tab" aria-selected="false">Branding</button>
-              <button type="button" class="filter-pill" data-filter="design" role="tab" aria-selected="false">Design</button>
-              <button type="button" class="filter-pill" data-filter="video" role="tab" aria-selected="false">Video</button>
-              <button type="button" class="filter-pill" data-filter="social" role="tab" aria-selected="false">Content &amp; Social</button>
-              <button type="button" class="filter-pill" data-filter="web" role="tab" aria-selected="false">Web Dev</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="work-grid" id="work-grid">
-
-          <article class="work-card" data-category="branding design" data-case="maison-velour" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Maison Velour case study">
-            <div class="work-card__spotlight"></div>
-            <div class="work-card__media">
-              <img src="assets/work-branding.jpg" alt="Maison Velour Luxury Fragrance Rebrand" class="work-card__img" />
-              <span class="work-card__year">2026</span>
-              <span class="work-card__metric">+210% Launch Revenue</span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <div class="work-card__cat">Branding · Packaging Design</div>
-                <h3 class="work-card__title">Maison Velour</h3>
-                <p class="work-card__summary">Full identity system, custom embossed packaging &amp; launch lookbook.</p>
-              </div>
-              <span class="work-card__btn" aria-hidden="true">↗</span>
-            </div>
-          </article>
-
-          <article class="work-card is-staggered" data-category="video" data-case="nocturne-film" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Nocturne Cinema Campaign case study">
-            <div class="work-card__spotlight"></div>
-            <div class="work-card__media">
-              <img src="assets/work-video.jpg" alt="Nocturne Studio Commercial Film Series" class="work-card__img" />
-              <span class="work-card__year">2026</span>
-              <span class="work-card__metric">4.2M Organic Views</span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <div class="work-card__cat">Video Production · Motion</div>
-                <h3 class="work-card__title">Nocturne Cinema Campaign</h3>
-                <p class="work-card__summary">Hero launch film, 24 vertical reels &amp; sonic identity package.</p>
-              </div>
-              <span class="work-card__btn" aria-hidden="true">↗</span>
-            </div>
-          </article>
-
-          <article class="work-card" data-category="web design" data-case="kinetik-flagship" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Aurelia Digital Flagship case study">
-            <div class="work-card__spotlight"></div>
-            <div class="work-card__media">
-              <img src="assets/work-web.jpg" alt="Aurelia Interactive Flagship Website" class="work-card__img" />
-              <span class="work-card__year">2026</span>
-              <span class="work-card__metric">3.2× Lead Conversion</span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <div class="work-card__cat">Website Development · UI/UX</div>
-                <h3 class="work-card__title">Aurelia Digital Flagship</h3>
-                <p class="work-card__summary">Custom motion-first web platform with 99 Lighthouse performance.</p>
-              </div>
-              <span class="work-card__btn" aria-hidden="true">↗</span>
-            </div>
-          </article>
-
-          <article class="work-card is-staggered" data-category="social content" data-case="solis-social" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Solis Collective case study">
-            <div class="work-card__spotlight"></div>
-            <div class="work-card__media">
-              <img src="assets/work-social.jpg" alt="Solis Lifestyle Content and Social Growth" class="work-card__img" />
-              <span class="work-card__year">2026</span>
-              <span class="work-card__metric">5.4× Paid Social ROAS</span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <div class="work-card__cat">Content · Social Management</div>
-                <h3 class="work-card__title">Solis Collective</h3>
-                <p class="work-card__summary">Monthly editorial direction, reels &amp; paid social scaling to 5.4× ROAS.</p>
-              </div>
-              <span class="work-card__btn" aria-hidden="true">↗</span>
-            </div>
-          </article>
-
-          <article class="work-card" data-category="design branding" data-case="atelier-print" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Atelier Editions case study">
-            <div class="work-card__spotlight"></div>
-            <div class="work-card__media">
-              <img src="assets/work-design.jpg" alt="Atelier Print and Editorial Collateral" class="work-card__img" />
-              <span class="work-card__year">2025</span>
-              <span class="work-card__metric">4× Press Pickups</span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <div class="work-card__cat">Designing · Print &amp; Collateral</div>
-                <h3 class="work-card__title">Atelier Editions</h3>
-                <p class="work-card__summary">Tactile monograph books, stationery suite &amp; campaign identity.</p>
-              </div>
-              <span class="work-card__btn" aria-hidden="true">↗</span>
-            </div>
-          </article>
-
-          <article class="work-card is-staggered" data-category="branding video web" data-case="vyntra-lab" data-tilt data-cursor="VIEW CASE" role="button" tabindex="0" aria-label="Open Obsidian Object Lab case study">
-            <div class="work-card__spotlight"></div>
-            <div class="work-card__media">
-              <img src="assets/hero-sculpture.jpg" alt="Obsidian Object Lab Sculptural 3D Identity &amp; Launch" class="work-card__img" />
-              <span class="work-card__year">2026</span>
-              <span class="work-card__metric">14K Waitlist Signups</span>
-            </div>
-            <div class="work-card__body">
-              <div>
-                <div class="work-card__cat">Branding · Video · Web</div>
-                <h3 class="work-card__title">Obsidian Object Lab</h3>
-                <p class="work-card__summary">3D visual language, teaser films &amp; immersive product drop site.</p>
-              </div>
-              <span class="work-card__btn" aria-hidden="true">↗</span>
-            </div>
-          </article>
-
-        </div>
-
-        <div class="work-footer-cta" data-reveal>
-          <div>
-            <h3 class="work-footer-cta__title">Ready to feature your brand here next?</h3>
-            <p class="work-footer-cta__sub">We partner with a limited number of ambitious teams each quarter for undivided creative focus.</p>
-          </div>
-          <a href="#contact" class="btn btn--primary" data-magnetic data-cursor="INQUIRE">
-            <span class="btn__bg"></span>
-            <span class="btn__text">Book a Discovery Call</span>
-            <span class="btn__icon" aria-hidden="true">↗</span>
-          </a>
         </div>
       </div>
     </section>
@@ -855,101 +701,6 @@
               <div class="process-step__deliver">Launch · Social · Scale</div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         PRICING / ENGAGEMENT PACKAGES (DARK OXBLOOD)
-         =================================================================== -->
-    <section class="section-dark section-dark--ambient" id="pricing">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <div>
-            <span class="eyebrow"><span class="eyebrow__dot"></span> Pricing &amp; Packages</span>
-            <h2 class="section-title">
-              Transparent plans,<br />
-              <span class="serif-italic text-champagne">built</span> to scale.
-            </h2>
-          </div>
-          <p class="section-subtitle">
-            Flexible monthly retainers and one-time flagship launches tailored to your goals — zero hidden retainers or surprise invoices.
-          </p>
-        </div>
-
-        <div class="pricing-grid">
-          <article class="price-card" data-reveal>
-            <div class="price-card__top">
-              <span class="price-card__tier">01 // Starter</span>
-              <h3 class="price-card__name">Brand &amp; Social Essentials</h3>
-              <p class="price-card__desc">Ideal for growing businesses building a consistent, polished presence online.</p>
-            </div>
-            <div class="price-card__amount">
-              <strong>Custom Quote</strong>
-              <span>Monthly Retainer</span>
-            </div>
-            <ul class="price-card__list">
-              <li>12 Designed Posts &amp; Carousels</li>
-              <li>6 Short-Form Reels &amp; Edits</li>
-              <li>Monthly Content Calendar &amp; Copy</li>
-              <li>Account Scheduling &amp; Management</li>
-              <li>Monthly Performance Snapshot</li>
-            </ul>
-            <button type="button" class="btn btn--ghost btn--full" data-select-budget="Single Campaign / Project" data-magnetic>
-              <span class="btn__bg"></span>
-              <span class="btn__text">Request Starter Quote</span>
-              <span class="btn__icon" aria-hidden="true">↗</span>
-            </button>
-          </article>
-
-          <article class="price-card is-featured" data-reveal>
-            <span class="price-card__badge">Most Popular</span>
-            <div class="price-card__top">
-              <span class="price-card__tier">02 // Growth</span>
-              <h3 class="price-card__name">Full Creative Retainer</h3>
-              <p class="price-card__desc">Our dedicated design, video, content, social, and paid growth engine under one roof.</p>
-            </div>
-            <div class="price-card__amount">
-              <strong>Custom Quote</strong>
-              <span>Monthly Partnership</span>
-            </div>
-            <ul class="price-card__list">
-              <li>20+ Editorial Posts &amp; Campaign Assets</li>
-              <li>12 High-Retention Reels &amp; Motion Cuts</li>
-              <li>Meta &amp; Google Paid Ad Management</li>
-              <li>Monthly Shoot &amp; Art Direction</li>
-              <li>Direct Creative Director &amp; Live Reporting</li>
-            </ul>
-            <button type="button" class="btn btn--primary btn--full" data-select-budget="Monthly Retainer" data-magnetic>
-              <span class="btn__bg"></span>
-              <span class="btn__text">Start Growth Partnership</span>
-              <span class="btn__icon" aria-hidden="true">↗</span>
-            </button>
-          </article>
-
-          <article class="price-card" data-reveal>
-            <div class="price-card__top">
-              <span class="price-card__tier">03 // Flagship</span>
-              <h3 class="price-card__name">Full Rebrand + Website</h3>
-              <p class="price-card__desc">Complete visual identity, launch films, and a custom-coded conversion website.</p>
-            </div>
-            <div class="price-card__amount">
-              <strong>Custom Quote</strong>
-              <span>One-Time Launch</span>
-            </div>
-            <ul class="price-card__list">
-              <li>Brand Strategy, Logo &amp; Guidelines</li>
-              <li>Custom Responsive Website &amp; SEO</li>
-              <li>E-Commerce / Funnel Architecture</li>
-              <li>Launch Photography &amp; Brand Film</li>
-              <li>30-Day Post-Launch Priority Support</li>
-            </ul>
-            <button type="button" class="btn btn--ghost btn--full" data-select-budget="Full Rebrand + Website" data-magnetic>
-              <span class="btn__bg"></span>
-              <span class="btn__text">Book Flagship Launch</span>
-              <span class="btn__icon" aria-hidden="true">↗</span>
-            </button>
-          </article>
         </div>
       </div>
     </section>
@@ -1044,6 +795,71 @@
     </section>
 
     <!-- ===================================================================
+         INDUSTRIES WE SERVE & FAQS
+         =================================================================== -->
+    <section class="advantage-section" id="industries">
+      <div class="container">
+        <div class="advantage-header" data-reveal>
+          <span class="advantage-eyebrow">Who We Help</span>
+          <h2 class="advantage-title">Industries We Serve</h2>
+          <p class="advantage-subtitle">
+            Tailored digital marketing, creative direction, and conversion-focused web development for high-growth sectors.
+          </p>
+        </div>
+
+        <div class="industries-grid" data-reveal>
+          <div class="industry-card"><span class="industry-card__num">01</span><span class="industry-card__name">Healthcare</span></div>
+          <div class="industry-card"><span class="industry-card__num">02</span><span class="industry-card__name">Salons &amp; Beauty</span></div>
+          <div class="industry-card"><span class="industry-card__num">03</span><span class="industry-card__name">Fashion Brands</span></div>
+          <div class="industry-card"><span class="industry-card__num">04</span><span class="industry-card__name">Jewellery</span></div>
+          <div class="industry-card"><span class="industry-card__num">05</span><span class="industry-card__name">Wedding &amp; Event Managers</span></div>
+          <div class="industry-card"><span class="industry-card__num">06</span><span class="industry-card__name">Real Estate</span></div>
+          <div class="industry-card"><span class="industry-card__num">07</span><span class="industry-card__name">Retail &amp; E-Commerce</span></div>
+          <div class="industry-card"><span class="industry-card__num">08</span><span class="industry-card__name">Manufacturing</span></div>
+          <div class="industry-card"><span class="industry-card__num">09</span><span class="industry-card__name">Hospitality</span></div>
+          <div class="industry-card"><span class="industry-card__num">10</span><span class="industry-card__name">IT &amp; SaaS</span></div>
+        </div>
+
+        <div class="advantage-header" style="margin-top: clamp(4.5rem, 8vw, 6.5rem);" data-reveal>
+          <span class="advantage-eyebrow">FAQs</span>
+          <h2 class="advantage-title">Questions Answered</h2>
+        </div>
+
+        <div class="faq-list faq-list--light" data-reveal>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Can you deliver a website in just 72 hours?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>Yes — with your brief and brand assets ready at kickoff, our dedicated sprint team ships a fast, mobile-responsive business website or landing page in 72 hours.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Who will I be working with directly?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>You work directly with our three founders — Vaishnavi (CEO), Priyanshi (CTO), and Bansari (COO) — plus our creative specialists, with 24×7 support and complete transparency.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you manage SEO, Meta Ads, and Social Media together?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>Yes. Most clients bundle SEO, Meta/PPC advertising, social media management, video editing, content creation, and web development under one roof for cohesive growth.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
          CONTACT / PROJECT INQUIRY SECTION
          =================================================================== -->
     <section class="contact-section" id="contact">
@@ -1091,20 +907,23 @@
 
           <div class="contact-card" data-reveal="scale">
             <form id="inquiry-form" novalidate>
-              <div class="field-group">
-                <span class="field-label">Services You Need</span>
-                <div class="chip-select" id="service-chips">
-                  <button type="button" class="chip-btn is-selected" data-value="Designing" aria-pressed="true">Designing</button>
-                  <button type="button" class="chip-btn" data-value="Content" aria-pressed="false">Content</button>
-                  <button type="button" class="chip-btn" data-value="Video" aria-pressed="false">Video</button>
-                  <button type="button" class="chip-btn is-selected" data-value="Branding" aria-pressed="true">Branding</button>
-                  <button type="button" class="chip-btn" data-value="Social Media" aria-pressed="false">Social Media</button>
-                  <button type="button" class="chip-btn" data-value="Website Development" aria-pressed="false">Web Development</button>
-                  <button type="button" class="chip-btn" data-value="Performance Marketing" aria-pressed="false">Paid Ads</button>
-                  <button type="button" class="chip-btn" data-value="SEO & Growth" aria-pressed="false">SEO &amp; Growth</button>
-                  <button type="button" class="chip-btn" data-value="E-Commerce" aria-pressed="false">E-Commerce</button>
-                  <button type="button" class="chip-btn" data-value="Photography" aria-pressed="false">Photography</button>
-                </div>
+              <div class="field-group" data-field="service">
+                <label class="field-label" for="client-service">Select Service *</label>
+                <select class="field-input" id="client-service" name="service" required>
+                  <option value="">— Select a service —</option>
+                  <option value="SEO">Search Engine Optimization (SEO)</option>
+                  <option value="Paid Ads">PPC &amp; Meta Ads</option>
+                  <option value="Social Media">Social Media Marketing &amp; Management</option>
+                  <option value="Website Development">Website &amp; Landing Page Development</option>
+                  <option value="Branding">Branding &amp; Identity</option>
+                  <option value="Designing">Graphic Design &amp; Creatives</option>
+                  <option value="Video">Video Editing &amp; Production</option>
+                  <option value="Content">Content / Wedding Content Creation</option>
+                  <option value="E-Commerce">E-Commerce Marketing</option>
+                  <option value="Influencer Management">Influencer Social Media Management</option>
+                  <option value="Full Package">Full Creative &amp; Growth Retainer</option>
+                </select>
+                <span class="field-error" id="error-service">Please select a service.</span>
               </div>
 
               <div class="form-row">
@@ -1187,12 +1006,10 @@
         <div>
           <p class="footer-heading">Navigation</p>
           <ul class="footer-links">
-            <li><a href="#top">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#work">Portfolio</a></li>
-            <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#manifesto">About</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
 

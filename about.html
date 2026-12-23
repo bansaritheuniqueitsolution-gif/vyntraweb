@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Vyntra Creative Studio</title>
+  <meta name="description" content="Meet Vaishnavi, Priyanshi, and Bansari — the three founders behind Vyntra Creative Studio combining strategy, technology, and operational excellence." />
+  <meta name="theme-color" content="#2D0E13" />
+  <link rel="icon" type="image/png" href="assets/vyntra-logo-cream.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+</head>
+<body id="top">
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-ring__label" id="cursor-label"></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <a href="index.html" class="header-brand" data-cursor="HOME" aria-label="Vyntra Creative Studio Home">
+      <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" class="header-brand__logo header-brand__logo--cream" />
+      <img src="assets/vyntra-logo-oxblood.png" alt="" class="header-brand__logo header-brand__logo--oxblood" aria-hidden="true" />
+    </a>
+
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a href="index.html" class="header-nav__link">Home</a>
+      <div class="nav-dropdown" data-nav-dropdown>
+        <button type="button" class="header-nav__link nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+          <span>Services</span>
+          <svg class="nav-dropdown__chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="nav-dropdown__menu" role="menu">
+          <a href="services.html#seo" class="nav-dropdown__item" role="menuitem"><span>01</span> SEO &amp; Organic Growth</a>
+          <a href="services.html#ppc" class="nav-dropdown__item" role="menuitem"><span>02</span> PPC &amp; Meta Ads</a>
+          <a href="services.html#social" class="nav-dropdown__item" role="menuitem"><span>03</span> Social Media Marketing</a>
+          <a href="services.html#web" class="nav-dropdown__item" role="menuitem"><span>04</span> Website Design &amp; Dev</a>
+          <a href="services.html#branding" class="nav-dropdown__item" role="menuitem"><span>05</span> Branding &amp; Design</a>
+          <a href="services.html#video" class="nav-dropdown__item" role="menuitem"><span>06</span> Video Editing &amp; Production</a>
+          <a href="services.html#content" class="nav-dropdown__item" role="menuitem"><span>07</span> Content &amp; Wedding Content</a>
+          <a href="services.html#ecommerce" class="nav-dropdown__item" role="menuitem"><span>08</span> E-Commerce &amp; Influencers</a>
+          <a href="services.html" class="nav-dropdown__all" role="menuitem">View All Services ↗</a>
+        </div>
+      </div>
+      <a href="about.html" class="header-nav__link is-active">About</a>
+      <a href="contact.html" class="header-nav__link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn--primary btn--sm" data-magnetic data-cursor="LET'S TALK">
+        <span class="btn__bg"></span>
+        <span class="btn__text">Start a Project</span>
+        <span class="btn__icon" aria-hidden="true">↗</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link"><span>01</span> Home</a>
+      <a href="services.html" class="mobile-menu__link"><span>02</span> Services</a>
+      <a href="about.html" class="mobile-menu__link"><span>03</span> About</a>
+      <a href="contact.html" class="mobile-menu__link"><span>04</span> Contact</a>
+    </div>
+    <div class="mobile-menu__foot">
+      <p>hello@vyntrastudio.com</p>
+      <p>Creative Direction · Full-Stack Brand Studio</p>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <span class="eyebrow"><span class="eyebrow__dot"></span> About Our Company</span>
+        <h1 class="page-hero__title">
+          Three Founders. One Vision.<br />
+          <span class="serif-italic">Endless Possibilities.</span>
+        </h1>
+        <div class="page-hero__copy">
+          <p>
+            We are a team of passionate entrepreneurs bringing together business strategy, technology and operational excellence to help businesses grow in the digital world.
+          </p>
+          <p>
+            Founded by Vaishnavi, Priyanshi and Bansari, our company focuses on delivering innovative digital marketing, creative solutions, website development and intelligent automation that create meaningful business impact.
+          </p>
+          <p>
+            We believe successful digital growth comes from combining creativity, technology and the right strategy. Our mission is to help businesses strengthen their digital presence, connect with the right audience and turn opportunities into measurable growth.
+          </p>
+        </div>
+        <div class="page-hero__actions">
+          <a href="contact.html" class="btn btn--primary" data-magnetic data-cursor="TALK">
+            <span class="btn__bg"></span>
+            <span class="btn__text">Let's Talk About Your Project</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+          <a href="services.html" class="btn btn--ghost" data-magnetic>
+            <span class="btn__bg"></span>
+            <span class="btn__text">Explore Services</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MEET OUR FOUNDERS -->
+    <section class="section-cream" id="founders">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Leadership</span>
+            <h2 class="section-title section-title--dark">
+              Meet Our <span class="serif-italic text-wine">Founders</span>
+            </h2>
+          </div>
+          <p class="section-subtitle section-subtitle--dark">
+            Three complementary disciplines — strategy, technology, and operations — working together directly on every client partnership.
+          </p>
+        </div>
+
+        <div class="founders-grid">
+          <article class="founder-card" data-reveal>
+            <div class="founder-card__portrait">
+              <span class="founder-card__tag">CEO</span>
+              <span class="founder-card__monogram" aria-hidden="true">V</span>
+              <span class="founder-card__idx">01 / 03</span>
+            </div>
+            <div class="founder-card__body">
+              <h3 class="founder-card__name">Vaishnavi</h3>
+              <span class="founder-card__role">Chief Executive Officer</span>
+              <p class="founder-card__desc">
+                Leading the company's vision, business strategy and overall growth.
+              </p>
+            </div>
+          </article>
+
+          <article class="founder-card delay-1" data-reveal>
+            <div class="founder-card__portrait">
+              <span class="founder-card__tag">CTO</span>
+              <span class="founder-card__monogram" aria-hidden="true">P</span>
+              <span class="founder-card__idx">02 / 03</span>
+            </div>
+            <div class="founder-card__body">
+              <h3 class="founder-card__name">Priyanshi</h3>
+              <span class="founder-card__role">Chief Technology Officer</span>
+              <p class="founder-card__desc">
+                Leading technology, innovation and digital solution development.
+              </p>
+            </div>
+          </article>
+
+          <article class="founder-card delay-2" data-reveal>
+            <div class="founder-card__portrait">
+              <span class="founder-card__tag">COO</span>
+              <span class="founder-card__monogram" aria-hidden="true">B</span>
+              <span class="founder-card__idx">03 / 03</span>
+            </div>
+            <div class="founder-card__body">
+              <h3 class="founder-card__name">Bansari</h3>
+              <span class="founder-card__role">Chief Operating Officer</span>
+              <p class="founder-card__desc">
+                Managing business operations, project execution and service delivery.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="founders-note" data-reveal>
+          Monogram emblems shown as placeholders — swap in actual founder photographs anytime inside <code>about.html</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. OUR LEADERSHIP & RESPONSIBILITIES -->
+    <section class="section-dark section-dark--ambient" id="responsibilities">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> How We Lead</span>
+            <h2 class="section-title">
+              Leadership &amp;<br />
+              <span class="serif-italic text-champagne">Responsibilities</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Clear ownership across strategy, engineering, and delivery so every project moves fast without miscommunication.
+          </p>
+        </div>
+
+        <div class="leader-table-wrap" data-reveal>
+          <table class="leader-table">
+            <thead>
+              <tr>
+                <th>Founder</th>
+                <th>Position</th>
+                <th>Key Responsibilities</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Vaishnavi</td>
+                <td><span class="leader-badge">CEO</span></td>
+                <td>Business strategy, leadership, partnerships and business development</td>
+              </tr>
+              <tr>
+                <td>Priyanshi</td>
+                <td><span class="leader-badge">CTO</span></td>
+                <td>Technology strategy, technical architecture, innovation and development</td>
+              </tr>
+              <tr>
+                <td>Bansari</td>
+                <td><span class="leader-badge">COO</span></td>
+                <td>Operations, project management, client coordination and delivery</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 & 5. MISSION & VISION -->
+    <section class="advantage-section" id="mission-vision">
+      <div class="container">
+        <div class="mv-grid">
+          <article class="mv-card" data-reveal>
+            <span class="advantage-eyebrow">04 // Our Mission</span>
+            <h2 class="mv-card__title">Empowering Sustainable Digital Growth</h2>
+            <p class="mv-card__text">
+              To empower businesses with innovative digital marketing and technology solutions that improve online visibility, strengthen customer relationships and drive sustainable business growth.
+            </p>
+          </article>
+
+          <article class="mv-card mv-card--dark delay-1" data-reveal>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> 05 // Our Vision</span>
+            <h2 class="mv-card__title">A Trusted International Growth Partner</h2>
+            <p class="mv-card__text">
+              To become a trusted international digital growth partner, helping businesses succeed through creativity, technology, strategic thinking and continuous innovation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OUR CORE VALUES -->
+    <section class="section-velvet" id="values">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> What Guides Us</span>
+            <h2 class="section-title">
+              Our Core <span class="serif-italic text-champagne">Values</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            The four principles behind every campaign we launch, website we engineer, and partnership we build.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card" data-reveal>
+            <span class="value-card__num">01 // INNOVATION</span>
+            <h3 class="value-card__title">Innovation</h3>
+            <p class="value-card__desc">Embracing new ideas and technologies.</p>
+          </article>
+
+          <article class="value-card delay-1" data-reveal>
+            <span class="value-card__num">02 // TRUST</span>
+            <h3 class="value-card__title">Trust</h3>
+            <p class="value-card__desc">Building transparent client relationships.</p>
+          </article>
+
+          <article class="value-card delay-2" data-reveal>
+            <span class="value-card__num">03 // RESULTS</span>
+            <h3 class="value-card__title">Results</h3>
+            <p class="value-card__desc">Focusing on meaningful business outcomes.</p>
+          </article>
+
+          <article class="value-card delay-3" data-reveal>
+            <span class="value-card__num">04 // COLLABORATION</span>
+            <h3 class="value-card__title">Collaboration</h3>
+            <p class="value-card__desc">Growing together with clients and teams.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FINAL ABOUT US CTA -->
+    <section class="page-cta-band">
+      <div class="container" data-reveal>
+        <span class="eyebrow"><span class="eyebrow__dot"></span> Work With Us</span>
+        <h2 class="page-cta-band__title">
+          Have a Vision for Your Business? <span class="serif-italic text-champagne">Let's Build It Together.</span>
+        </h2>
+        <p class="page-cta-band__sub">
+          Partner with a team that combines strategy, technology and creativity to move your business forward.
+        </p>
+        <div class="page-cta-band__actions">
+          <a href="contact.html" class="btn btn--primary" data-magnetic data-cursor="CONTACT">
+            <span class="btn__bg"></span>
+            <span class="btn__text">Let's Talk About Your Project</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-heading">Vyntra Creative Studio</p>
+          <p class="footer-blurb">
+            A full-spectrum creative house crafting identities, content, films, social engines, and interactive websites for brands that refuse to blend in.
+          </p>
+          <div class="footer-status">
+            <span class="status-dot-live" aria-hidden="true"></span>
+            24×7 Support · Q1 2027 Open
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Services</p>
+          <ul class="footer-links">
+            <li><a href="services.html#seo">Search Engine Optimization</a></li>
+            <li><a href="services.html#ppc">Pay-Per-Click Ads</a></li>
+            <li><a href="services.html#social">Social Media Marketing</a></li>
+            <li><a href="services.html#web">Website Development</a></li>
+            <li><a href="services.html#branding">Branding &amp; Design</a></li>
+            <li><a href="services.html#video">Video Editing &amp; Production</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Connect</p>
+          <ul class="footer-links">
+            <li><a href="contact.html">Start a Project</a></li>
+            <li><a href="mailto:hello@vyntrastudio.com">hello@vyntrastudio.com</a></li>
+            <li><a href="contact.html">Instagram ↗</a></li>
+            <li><a href="contact.html">LinkedIn ↗</a></li>
+            <li><a href="contact.html">Behance ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" data-reveal="fade">
+        <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" />
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Vyntra Creative Studio · All Rights Reserved</span>
+        <span id="footer-clock">IST --:--</span>
+        <a href="#top" class="back-to-top" data-magnetic data-cursor="TOP">
+          Back to Top <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/motion.js" defer></script>
+</body>
+</html>

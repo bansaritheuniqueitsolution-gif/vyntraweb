@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Vyntra Creative Studio</title>
+  <meta name="description" content="Explore Vyntra Creative Studio's full suite of digital marketing, SEO, PPC, social media, website development, branding, video editing, content creation, and e-commerce services." />
+  <meta name="theme-color" content="#2D0E13" />
+  <link rel="icon" type="image/png" href="assets/vyntra-logo-cream.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/pages.css" />
+</head>
+<body id="top">
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-ring__label" id="cursor-label"></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <a href="index.html" class="header-brand" data-cursor="HOME" aria-label="Vyntra Creative Studio Home">
+      <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" class="header-brand__logo header-brand__logo--cream" />
+      <img src="assets/vyntra-logo-oxblood.png" alt="" class="header-brand__logo header-brand__logo--oxblood" aria-hidden="true" />
+    </a>
+
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a href="index.html" class="header-nav__link">Home</a>
+      <div class="nav-dropdown" data-nav-dropdown>
+        <button type="button" class="header-nav__link nav-dropdown__trigger is-active" aria-expanded="false" aria-haspopup="true">
+          <span>Services</span>
+          <svg class="nav-dropdown__chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="nav-dropdown__menu" role="menu">
+          <a href="#seo" class="nav-dropdown__item" role="menuitem"><span>01</span> SEO &amp; Organic Growth</a>
+          <a href="#ppc" class="nav-dropdown__item" role="menuitem"><span>02</span> PPC &amp; Meta Ads</a>
+          <a href="#social" class="nav-dropdown__item" role="menuitem"><span>03</span> Social Media Marketing</a>
+          <a href="#web" class="nav-dropdown__item" role="menuitem"><span>04</span> Website Design &amp; Dev</a>
+          <a href="#branding" class="nav-dropdown__item" role="menuitem"><span>05</span> Branding &amp; Design</a>
+          <a href="#video" class="nav-dropdown__item" role="menuitem"><span>06</span> Video Editing &amp; Production</a>
+          <a href="#content" class="nav-dropdown__item" role="menuitem"><span>07</span> Content &amp; Wedding Content</a>
+          <a href="#ecommerce" class="nav-dropdown__item" role="menuitem"><span>08</span> E-Commerce &amp; Influencers</a>
+          <a href="#catalog" class="nav-dropdown__all" role="menuitem">View All Services ↗</a>
+        </div>
+      </div>
+      <a href="about.html" class="header-nav__link">About</a>
+      <a href="contact.html" class="header-nav__link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn--primary btn--sm" data-magnetic data-cursor="LET'S TALK">
+        <span class="btn__bg"></span>
+        <span class="btn__text">Start a Project</span>
+        <span class="btn__icon" aria-hidden="true">↗</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__links">
+      <a href="index.html" class="mobile-menu__link"><span>01</span> Home</a>
+      <a href="services.html" class="mobile-menu__link"><span>02</span> Services</a>
+      <a href="about.html" class="mobile-menu__link"><span>03</span> About</a>
+      <a href="contact.html" class="mobile-menu__link"><span>04</span> Contact</a>
+    </div>
+    <div class="mobile-menu__foot">
+      <p>hello@vyntrastudio.com</p>
+      <p>Creative Direction · Full-Stack Brand Studio</p>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <span class="eyebrow"><span class="eyebrow__dot"></span> Digital Marketing &amp; Technology Agency</span>
+        <h1 class="page-hero__title">
+          Services Built to Turn<br />
+          Goals Into <span class="serif-italic">Measurable Growth.</span>
+        </h1>
+        <div class="page-hero__copy">
+          <p>
+            Helping businesses grow online through strategic digital marketing, SEO, performance advertising, creative branding, content creation, and high-converting websites — all delivered by one unified team.
+          </p>
+        </div>
+        <div class="page-hero__pills">
+          <span class="page-pill">SEO &amp; Organic Growth</span>
+          <span class="page-pill">Performance Marketing</span>
+          <span class="page-pill">72-Hour Website Delivery</span>
+          <span class="page-pill">AI Automation</span>
+        </div>
+        <div class="page-hero__actions">
+          <a href="contact.html" class="btn btn--primary" data-magnetic data-cursor="BOOK">
+            <span class="btn__bg"></span>
+            <span class="btn__text">Get a Free Consultation</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+          <a href="#catalog" class="btn btn--ghost" data-magnetic>
+            <span class="btn__bg"></span>
+            <span class="btn__text">Browse All Services</span>
+            <span class="btn__icon" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE VYNTRA PROMISE STRIP -->
+    <div class="promise-strip">
+      <div class="container promise-grid">
+        <div class="promise-item">
+          <span class="promise-item__kicker">Always Available</span>
+          <span class="promise-item__title">24×7 Support</span>
+        </div>
+        <div class="promise-item">
+          <span class="promise-item__kicker">Rapid Launch</span>
+          <span class="promise-item__title">Website in 72 Hours</span>
+        </div>
+        <div class="promise-item">
+          <span class="promise-item__kicker">Culture</span>
+          <span class="promise-item__title">Growth Mindset</span>
+        </div>
+        <div class="promise-item">
+          <span class="promise-item__kicker">Partnership</span>
+          <span class="promise-item__title">100% Transparency</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPLETE SERVICE CATALOG -->
+    <section class="section-dark section-dark--ambient" id="catalog">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> Full Capabilities</span>
+            <h2 class="section-title">
+              Everything your brand<br />
+              needs to <span class="serif-italic text-champagne">dominate.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Choose an individual service or combine multiple capabilities into a tailored monthly growth retainer.
+          </p>
+        </div>
+
+        <div class="svc-detail-grid">
+
+          <!-- 01 SEO -->
+          <article class="svc-detail-card" id="seo" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">01 / SEO</span>
+            </div>
+            <h3 class="svc-detail-card__title">Search Engine Optimization (SEO)</h3>
+            <p class="svc-detail-card__desc">Improve website visibility and organic search rankings.</p>
+            <ul class="svc-detail-list">
+              <li>Technical SEO</li>
+              <li>On-page SEO</li>
+              <li>Off-page SEO &amp; link building</li>
+              <li>Keyword research</li>
+              <li>Local SEO</li>
+              <li>SEO audits</li>
+              <li>Content optimisation</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=SEO" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore SEO Services</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02 PPC -->
+          <article class="svc-detail-card delay-1" id="ppc" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">02 / PPC &amp; Meta Ads</span>
+            </div>
+            <h3 class="svc-detail-card__title">Pay-Per-Click Advertising (PPC)</h3>
+            <p class="svc-detail-card__desc">Generate targeted traffic and qualified leads through paid campaigns.</p>
+            <ul class="svc-detail-list">
+              <li>Google Search Ads</li>
+              <li>Meta (Facebook &amp; Instagram) Ads</li>
+              <li>Display Advertising</li>
+              <li>YouTube Ads</li>
+              <li>Remarketing Campaigns</li>
+              <li>Conversion Tracking</li>
+              <li>Campaign Optimisation</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=Paid+Ads" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore PPC Services</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 03 Social Media Marketing -->
+          <article class="svc-detail-card" id="social" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">03 / Social Media</span>
+            </div>
+            <h3 class="svc-detail-card__title">Social Media Marketing &amp; Management</h3>
+            <p class="svc-detail-card__desc">Build brand awareness and engage potential customers.</p>
+            <ul class="svc-detail-list">
+              <li>Instagram Marketing</li>
+              <li>Facebook Marketing</li>
+              <li>LinkedIn Marketing</li>
+              <li>Social Media Strategy</li>
+              <li>Content Calendars</li>
+              <li>Reels &amp; Creative Content</li>
+              <li>Community Management</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=Social+Media" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore Social Media Services</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04 Website Design & Development -->
+          <article class="svc-detail-card delay-1" id="web" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">04 / 72-Hour Delivery Available</span>
+            </div>
+            <h3 class="svc-detail-card__title">Website Design &amp; Development</h3>
+            <p class="svc-detail-card__desc">Create professional websites &amp; landing pages that convert visitors into customers.</p>
+            <ul class="svc-detail-list">
+              <li>Business Website Development</li>
+              <li>E-commerce Development</li>
+              <li>Landing Page Design</li>
+              <li>WordPress Development</li>
+              <li>UI/UX Design</li>
+              <li>Website Maintenance</li>
+              <li>Website Speed Optimisation</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=Website+Development" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore Web Development</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05 Branding & Creative Design -->
+          <article class="svc-detail-card" id="branding" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">05 / Identity &amp; Design</span>
+            </div>
+            <h3 class="svc-detail-card__title">Branding &amp; Creative Design</h3>
+            <p class="svc-detail-card__desc">Create a recognisable and consistent business identity.</p>
+            <ul class="svc-detail-list">
+              <li>Logo Design</li>
+              <li>Brand Identity</li>
+              <li>Brand Guidelines</li>
+              <li>Marketing Creatives</li>
+              <li>Graphic Design</li>
+              <li>Business Presentations</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=Branding" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore Branding Services</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 06 Video Editing & Production -->
+          <article class="svc-detail-card delay-1" id="video" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">06 / Film &amp; Motion</span>
+            </div>
+            <h3 class="svc-detail-card__title">Video Editing &amp; Production</h3>
+            <p class="svc-detail-card__desc">High-retention edits, reels, and commercial storytelling built to capture attention fast.</p>
+            <ul class="svc-detail-list">
+              <li>Instagram Reels &amp; Shorts</li>
+              <li>Brand Launch Films</li>
+              <li>Motion Graphics</li>
+              <li>Color Grading</li>
+              <li>Sound Design</li>
+              <li>Ad Creative Edits</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=Video" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Explore Video Services</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 07 Content Creation / Wedding Content Creation -->
+          <article class="svc-detail-card" id="content" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">07 / Content &amp; Events</span>
+            </div>
+            <h3 class="svc-detail-card__title">Content &amp; Wedding Content Creation</h3>
+            <p class="svc-detail-card__desc">Story-driven brand shoots, live event reels, and bespoke wedding content captured in real time.</p>
+            <ul class="svc-detail-list">
+              <li>Brand Content Shoots</li>
+              <li>Wedding Content Creation</li>
+              <li>Same-Day Event Reels</li>
+              <li>Scriptwriting &amp; Hooks</li>
+              <li>Editorial Copywriting</li>
+              <li>Product Flat-Lays</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=Content" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Book Content Creation</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 08 E-Commerce & Influencer Management -->
+          <article class="svc-detail-card delay-1" id="ecommerce" data-reveal>
+            <div class="svc-detail-card__head">
+              <span class="svc-detail-card__num">08 / Growth &amp; Creators</span>
+            </div>
+            <h3 class="svc-detail-card__title">E-Commerce Marketing &amp; Influencer Management</h3>
+            <p class="svc-detail-card__desc">Scale online sales and creator partnerships with streamlined, performance-driven execution.</p>
+            <ul class="svc-detail-list">
+              <li>E-Commerce Funnel Strategy</li>
+              <li>Shopping &amp; Catalog Ads</li>
+              <li>Influencer Social Management</li>
+              <li>Creator Outreach &amp; Briefs</li>
+              <li>Conversion Rate Optimization</li>
+              <li>Retention Automation</li>
+            </ul>
+            <div class="svc-detail-card__foot">
+              <a href="contact.html?service=E-Commerce" class="btn btn--primary btn--sm" data-magnetic>
+                <span class="btn__bg"></span>
+                <span class="btn__text">Scale Your Brand</span>
+                <span class="btn__icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKING PROCESS — 4 KEY STEPS (PLAN · MONITOR · EXECUTE · IMPROVE) -->
+    <section class="section-cream" id="process">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Our Working Process</span>
+            <h2 class="section-title section-title--dark">
+              We follow these<br />
+              <span class="serif-italic text-wine">four key steps.</span>
+            </h2>
+          </div>
+          <p class="section-subtitle section-subtitle--dark">
+            A continuous improvement cycle from your initial vision to final delivery and ongoing optimization.
+          </p>
+        </div>
+
+        <div class="process-grid" id="process-grid">
+          <div class="process-spine" aria-hidden="true">
+            <div class="process-spine__fill" id="process-spine-fill"></div>
+          </div>
+
+          <div class="process-step is-active" data-reveal>
+            <div class="process-step__node">01</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Plan</span>
+              <h3 class="process-step__title">Define Your Vision</h3>
+              <p class="process-step__desc">Set clear goals, brand direction, audience priorities, and measurable success milestones.</p>
+              <div class="process-step__deliver">Discovery · Strategy</div>
+            </div>
+          </div>
+
+          <div class="process-step delay-1" data-reveal>
+            <div class="process-step__node">02</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Execute</span>
+              <h3 class="process-step__title">Submit Your Request</h3>
+              <p class="process-step__desc">Share briefs, assets, and priorities through a streamlined kickoff with direct founder access.</p>
+              <div class="process-step__deliver">Onboarding · Kickoff</div>
+            </div>
+          </div>
+
+          <div class="process-step delay-2" data-reveal>
+            <div class="process-step__node">03</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Monitor</span>
+              <h3 class="process-step__title">Create &amp; Refine</h3>
+              <p class="process-step__desc">Our creative and tech teams craft, review, test, and polish every deliverable transparently.</p>
+              <div class="process-step__deliver">Craft · Feedback Loops</div>
+            </div>
+          </div>
+
+          <div class="process-step delay-3" data-reveal>
+            <div class="process-step__node">04</div>
+            <div class="process-step__card">
+              <span class="process-step__timing">Improve</span>
+              <h3 class="process-step__title">Project Delivered</h3>
+              <p class="process-step__desc">On-time launch followed by analytics tracking, optimization, and continuous scaling.</p>
+              <div class="process-step__deliver">Launch · Scale</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES WE SERVE -->
+    <section class="section-velvet" id="industries">
+      <div class="container">
+        <div class="advantage-header" data-reveal>
+          <span class="eyebrow"><span class="eyebrow__dot"></span> Sectors</span>
+          <h2 class="section-title">Industries We <span class="serif-italic text-champagne">Serve</span></h2>
+          <p class="section-subtitle" style="margin: 1rem auto 0;">
+            Tailored creative strategy, marketing funnels, and digital builds crafted for the unique buying journey of your industry.
+          </p>
+        </div>
+
+        <div class="industries-grid industries-grid--dark" data-reveal>
+          <div class="industry-card"><span class="industry-card__num">01</span><span class="industry-card__name">Healthcare</span></div>
+          <div class="industry-card"><span class="industry-card__num">02</span><span class="industry-card__name">Salons &amp; Beauty</span></div>
+          <div class="industry-card"><span class="industry-card__num">03</span><span class="industry-card__name">Fashion Brands</span></div>
+          <div class="industry-card"><span class="industry-card__num">04</span><span class="industry-card__name">Jewellery</span></div>
+          <div class="industry-card"><span class="industry-card__num">05</span><span class="industry-card__name">Wedding &amp; Event Managers</span></div>
+          <div class="industry-card"><span class="industry-card__num">06</span><span class="industry-card__name">Real Estate</span></div>
+          <div class="industry-card"><span class="industry-card__num">07</span><span class="industry-card__name">Retail &amp; E-Commerce</span></div>
+          <div class="industry-card"><span class="industry-card__num">08</span><span class="industry-card__name">Manufacturing</span></div>
+          <div class="industry-card"><span class="industry-card__num">09</span><span class="industry-card__name">Hospitality</span></div>
+          <div class="industry-card"><span class="industry-card__num">10</span><span class="industry-card__name">IT &amp; SaaS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section class="advantage-section" id="faqs">
+      <div class="container">
+        <div class="advantage-header" data-reveal>
+          <span class="advantage-eyebrow">Questions Answered</span>
+          <h2 class="advantage-title">Frequently Asked Questions</h2>
+          <p class="advantage-subtitle">
+            Everything you need to know about timelines, pricing, support, and starting your project with Vyntra.
+          </p>
+        </div>
+
+        <div class="faq-list faq-list--light" data-reveal>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Can you really deliver a business website in 72 hours?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>Yes — for focused business websites and high-converting landing pages with content ready at kickoff, our dedicated design and engineering sprint ships a responsive, launch-ready site within 72 hours.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you offer 24×7 support and direct access to the founders?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>Yes. Every partner gets transparent communication, responsive 24×7 support for urgent launches or campaigns, and direct collaboration with our creative and technical leads — zero endless middle layers.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I bundle multiple services like SEO, Social Media, and Web Dev?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>Absolutely. Most clients combine branding, content/video, social management, paid ads, and web development under one cohesive retainer so every channel speaks the exact same visual language.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How is pricing structured for one-time projects vs. retainers?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-panel__inner">
+              <p>We provide transparent, upfront custom quotes based on deliverables and scope — whether you need a one-time website/rebrand launch or a predictable monthly growth retainer. No hidden fees.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="page-cta-band">
+      <div class="container" data-reveal>
+        <span class="eyebrow"><span class="eyebrow__dot"></span> Ready to Grow?</span>
+        <h2 class="page-cta-band__title">
+          Turn your goals into <span class="serif-italic text-champagne">real momentum.</span>
+        </h2>
+        <p class="page-cta-band__sub">
+          Tell us what you're building and we'll map out the exact services, timeline, and investment within 24 hours.
+        </p>
+        <div class="page-cta-band__actions">
+          <a href="contact.html" class="btn btn--primary" data-magnetic data-cursor="CONTACT">
+            <span class="btn__bg"></span>
+            <span class="btn__text">Get a Free Consultation</span>
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-heading">Vyntra Creative Studio</p>
+          <p class="footer-blurb">
+            A full-spectrum creative house crafting identities, content, films, social engines, and interactive websites for brands that refuse to blend in.
+          </p>
+          <div class="footer-status">
+            <span class="status-dot-live" aria-hidden="true"></span>
+            24×7 Support · 72-Hour Web Sprint
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Services</p>
+          <ul class="footer-links">
+            <li><a href="#seo">SEO</a></li>
+            <li><a href="#ppc">PPC &amp; Meta Ads</a></li>
+            <li><a href="#social">Social Media Marketing</a></li>
+            <li><a href="#web">Website Development</a></li>
+            <li><a href="#branding">Branding &amp; Design</a></li>
+            <li><a href="#video">Video Editing &amp; Production</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Connect</p>
+          <ul class="footer-links">
+            <li><a href="contact.html">Start a Project</a></li>
+            <li><a href="mailto:hello@vyntrastudio.com">hello@vyntrastudio.com</a></li>
+            <li><a href="contact.html">Instagram ↗</a></li>
+            <li><a href="contact.html">LinkedIn ↗</a></li>
+            <li><a href="contact.html">Behance ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" data-reveal="fade">
+        <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" />
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Vyntra Creative Studio · All Rights Reserved</span>
+        <span id="footer-clock">IST --:--</span>
+        <a href="#top" class="back-to-top" data-magnetic data-cursor="TOP">
+          Back to Top <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/motion.js" defer></script>
+</body>
+</html>

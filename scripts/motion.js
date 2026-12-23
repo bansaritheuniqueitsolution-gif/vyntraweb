@@ -473,15 +473,17 @@
       });
     }
 
-    let currentId = 'top';
-    trackedSections.forEach((sec) => {
-      if (sec.getBoundingClientRect().top <= window.innerHeight * 0.38) {
-        currentId = sec.id === 'hero' ? 'top' : sec.id;
-      }
-    });
-    navLinks.forEach((link) => {
-      link.classList.toggle('is-active', link.getAttribute('href') === `#${currentId}`);
-    });
+    if (document.getElementById('hero')) {
+      let currentId = 'top';
+      trackedSections.forEach((sec) => {
+        if (sec.getBoundingClientRect().top <= window.innerHeight * 0.38) {
+          currentId = sec.id === 'hero' ? 'top' : sec.id;
+        }
+      });
+      navLinks.forEach((link) => {
+        link.classList.toggle('is-active', link.getAttribute('href') === `#${currentId}`);
+      });
+    }
   };
 
   window.addEventListener('scroll', onScroll, { passive: true });
@@ -596,17 +598,21 @@
     });
   });
 
-  const selectServiceChipAndScroll = (chipName) => {
-    const chips = document.querySelectorAll('#service-chips .chip-btn');
-    chips.forEach((chip) => {
-      if (chip.getAttribute('data-value') === chipName) {
-        chip.classList.add('is-selected');
-        chip.setAttribute('aria-pressed', 'true');
-        chip.classList.remove('is-pulse');
-        void chip.offsetWidth;
-        chip.classList.add('is-pulse');
-      }
-    });
+  const selectServiceChipAndScroll = (serviceName) => {
+    const serviceSelect = document.getElementById('client-service');
+    if (serviceSelect && serviceName) {
+      const target = serviceName.toLowerCase();
+      const map = {
+        'performance marketing': 'paid ads',
+        'seo & growth': 'seo'
+      };
+      const matchVal = map[target] || target;
+      Array.from(serviceSelect.options).forEach((opt) => {
+        if (opt.value.toLowerCase() === matchVal) serviceSelect.value = opt.value;
+      });
+      const group = serviceSelect.closest('[data-field="service"]');
+      if (group) group.classList.remove('has-error');
+    }
     const contactEl = document.getElementById('contact');
     if (contactEl) contactEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
@@ -1018,6 +1024,7 @@
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   if (form && formSuccess) {
+    const serviceInput = document.getElementById('client-service');
     const nameInput = document.getElementById('client-name');
     const emailInput = document.getElementById('client-email');
     const brandInput = document.getElementById('client-brand');
@@ -1033,6 +1040,7 @@
       if (group) group.classList.add('has-error');
     };
 
+    if (serviceInput) serviceInput.addEventListener('change', () => { if (serviceInput.value) clearErr('service'); });
     nameInput.addEventListener('input', () => { if (nameInput.value.trim()) clearErr('name'); });
     emailInput.addEventListener('input', () => { if (emailRegex.test(emailInput.value.trim())) clearErr('email'); });
 
@@ -1040,6 +1048,14 @@
       e.preventDefault();
       let valid = true;
       let firstInvalid = null;
+
+      if (serviceInput && !serviceInput.value) {
+        setErr('service');
+        valid = false;
+        firstInvalid = firstInvalid || serviceInput;
+      } else if (serviceInput) {
+        clearErr('service');
+      }
 
       if (!nameInput.value.trim()) {
         setErr('name');
@@ -1062,21 +1078,28 @@
         return;
       }
 
-      const selected = Array.from(document.querySelectorAll('#service-chips .chip-btn.is-selected'))
-        .map((c) => c.getAttribute('data-value'));
       const firstName = nameInput.value.trim().split(' ')[0];
-      const servicesText = selected.length ? selected.join(', ') : 'General Creative Consultation';
+      const servicesText = serviceInput && serviceInput.selectedIndex > 0
+        ? serviceInput.options[serviceInput.selectedIndex].text
+        : 'General Creative Consultation';
       const brandText = brandInput && brandInput.value.trim() ? brandInput.value.trim() : '—';
+      const phoneInput = document.getElementById('client-phone');
+      const industryInput = document.getElementById('client-industry');
+      const phoneText = phoneInput && phoneInput.value.trim() ? phoneInput.value.trim() : '';
+      const industryText = industryInput ? industryInput.value : '';
       const budgetText = budgetInput ? budgetInput.value : 'TBD';
 
-      formSuccessMsg.textContent = `Thank you, ${firstName}. Our directors received your brief and will respond to ${emailInput.value.trim()} within 24 hours.`;
+      formSuccessMsg.textContent = `Thank you, ${firstName}. Our founders received your brief and will respond to ${emailInput.value.trim()} within 24 hours.`;
       if (formSuccessSummary) {
         formSuccessSummary.replaceChildren();
-        [
-          ['SERVICES  ', servicesText],
-          ['BRAND     ', brandText],
-          ['ENGAGEMENT', budgetText]
-        ].forEach(([label, value]) => {
+        const rows = [
+          ['SERVICE   ', servicesText],
+          ['BRAND     ', brandText]
+        ];
+        if (phoneText) rows.push(['PHONE     ', phoneText]);
+        if (industryText) rows.push(['INDUSTRY  ', industryText]);
+        rows.push(['ENGAGEMENT', budgetText]);
+        rows.forEach(([label, value]) => {
           const row = document.createElement('div');
           row.textContent = `${label} : ${value}`;
           formSuccessSummary.appendChild(row);
@@ -1095,5 +1118,66 @@
       form.style.display = 'block';
       formSuccess.classList.remove('is-visible');
     });
+  }
+
+  // Navbar Services Dropdown (Click + Outside Click + Escape)
+  const navDropdowns = Array.from(document.querySelectorAll('[data-nav-dropdown]'));
+  const closeAllDropdowns = () => {
+    navDropdowns.forEach((dd) => {
+      dd.classList.remove('is-open');
+      const trig = dd.querySelector('.nav-dropdown__trigger');
+      if (trig) trig.setAttribute('aria-expanded', 'false');
+    });
+  };
+  navDropdowns.forEach((dd) => {
+    const trig = dd.querySelector('.nav-dropdown__trigger');
+    if (!trig) return;
+    trig.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !dd.classList.contains('is-open');
+      closeAllDropdowns();
+      dd.classList.toggle('is-open', willOpen);
+      trig.setAttribute('aria-expanded', String(willOpen));
+    });
+    dd.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeAllDropdowns));
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-nav-dropdown]')) closeAllDropdowns();
+  });
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAllDropdowns();
+  });
+
+  // Interactive FAQ Accordions (Home, Services, Contact)
+  document.querySelectorAll('.faq-item').forEach((item) => {
+    const trigger = item.querySelector('.faq-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', () => {
+      const opening = !item.classList.contains('is-open');
+      const list = item.closest('.faq-list');
+      if (list && opening) {
+        list.querySelectorAll('.faq-item.is-open').forEach((openItem) => {
+          openItem.classList.remove('is-open');
+          const openBtn = openItem.querySelector('.faq-trigger');
+          if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+        });
+      }
+      item.classList.toggle('is-open', opening);
+      trigger.setAttribute('aria-expanded', String(opening));
+    });
+  });
+
+  // Pre-select service dropdown from URL query param (e.g. contact.html?service=SEO)
+  try {
+    const serviceParam = new URLSearchParams(window.location.search).get('service');
+    const serviceSelect = document.getElementById('client-service');
+    if (serviceParam && serviceSelect) {
+      const target = serviceParam.toLowerCase();
+      Array.from(serviceSelect.options).forEach((opt) => {
+        if (opt.value.toLowerCase() === target) serviceSelect.value = opt.value;
+      });
+    }
+  } catch {
+    // Ignore malformed query strings
   }
 })();
