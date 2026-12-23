@@ -20,7 +20,7 @@
   const SERVICES_DATA = [
     {
       badge: '01 / DESIGNING',
-      counter: '01 / 06',
+      counter: '01 / 10',
       heading: 'Editorial Graphic & UI Systems',
       copy: 'Sharp typography, modular design libraries, packaging, and tactile print assets built to stay unmistakable across every screen and surface.',
       metric: 'Avg. Turnaround: 5–10 Days',
@@ -28,7 +28,7 @@
     },
     {
       badge: '02 / CONTENT',
-      counter: '02 / 06',
+      counter: '02 / 10',
       heading: 'Storytelling That Stops the Scroll',
       copy: 'Art-directed photography, crisp copywriting, editorial moodboards, and campaign concepts engineered to spark emotion and drive clicks.',
       metric: 'Avg. Engagement Lift: +3.6×',
@@ -36,7 +36,7 @@
     },
     {
       badge: '03 / VIDEO',
-      counter: '03 / 06',
+      counter: '03 / 10',
       heading: 'Cinema, Reels & Motion Design',
       copy: 'High-craft launch films, snappy vertical reels, 3D/2D motion systems, and sound-designed cuts engineered for retention in the first second.',
       metric: 'Retention Boost: +64% Avg.',
@@ -44,7 +44,7 @@
     },
     {
       badge: '04 / BRANDING',
-      counter: '04 / 06',
+      counter: '04 / 10',
       heading: 'Unmistakable Brand Worlds',
       copy: 'Positioning strategy, bespoke wordmarks, color architecture, and comprehensive brand manuals that turn emerging companies into icons.',
       metric: 'Full Identity: 3–5 Weeks',
@@ -52,7 +52,7 @@
     },
     {
       badge: '05 / SOCIAL MEDIA',
-      counter: '05 / 06',
+      counter: '05 / 10',
       heading: 'Marketing & Daily Management',
       copy: 'Always-on calendars, community growth, creator partnerships, and performance ad campaigns managed end-to-end with transparent reporting.',
       metric: 'Avg. Client Growth: 4.8× Reach',
@@ -60,11 +60,43 @@
     },
     {
       badge: '06 / WEB DEVELOPMENT',
-      counter: '06 / 06',
+      counter: '06 / 10',
       heading: 'Motion-Rich Custom Websites',
       copy: 'Responsive, SEO-ready, blazingly fast digital flagships and e-commerce builds packed with purposeful micro-interactions and zero bloat.',
       metric: 'Performance Target: 98+ Score',
       chip: 'Website Development'
+    },
+    {
+      badge: '07 / PERFORMANCE MARKETING',
+      counter: '07 / 10',
+      heading: 'High-ROI Meta & Google Ads',
+      copy: 'Full-funnel paid campaigns paired with rapid creative testing, audience retargeting, and clear ROAS reporting that drives qualified revenue.',
+      metric: 'Avg. Client ROAS: 4.6×',
+      chip: 'Performance Marketing'
+    },
+    {
+      badge: '08 / SEO & GROWTH',
+      counter: '08 / 10',
+      heading: 'Compounding Organic Visibility',
+      copy: 'Technical site audits, local search dominance, high-intent content clusters, and live conversion analytics built to keep inbound leads growing.',
+      metric: 'Organic Lift: +2.9× in 6 Mos',
+      chip: 'SEO & Growth'
+    },
+    {
+      badge: '09 / E-COMMERCE',
+      counter: '09 / 10',
+      heading: 'Conversion-Ready Storefronts',
+      copy: 'Bespoke Shopify builds, product drop landing pages, frictionless checkout UX, and automated retention flows engineered to lift average order value.',
+      metric: 'Conversion Lift: +42% Avg.',
+      chip: 'E-Commerce'
+    },
+    {
+      badge: '10 / PHOTOGRAPHY',
+      counter: '10 / 10',
+      heading: 'Editorial Shoots & Art Direction',
+      copy: 'Studio-lit product photography, lifestyle lookbooks, set styling, and retouching crafted so your site, ads, and socials share one cohesive signature.',
+      metric: 'Full Shoot Delivery: 7 Days',
+      chip: 'Photography'
     }
   ];
 
@@ -373,13 +405,13 @@
   const progressBar = document.getElementById('scroll-progress-bar');
   const manifestoWords = Array.from(document.querySelectorAll('.manifesto__word'));
   const manifestoSection = document.getElementById('manifesto');
-  const lightSections = Array.from(document.querySelectorAll('.section-cream'));
+  const lightSections = Array.from(document.querySelectorAll('.section-cream, .advantage-section'));
   const processGrid = document.getElementById('process-grid');
   const processSpineFill = document.getElementById('process-spine-fill');
   const processSteps = Array.from(document.querySelectorAll('.process-step'));
   const parallaxEls = Array.from(document.querySelectorAll('[data-parallax]'));
   const navLinks = Array.from(document.querySelectorAll('.header-nav__link'));
-  const trackedSections = ['manifesto', 'services', 'work', 'process', 'contact']
+  const trackedSections = ['hero', 'manifesto', 'services', 'work', 'pricing', 'contact']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -409,7 +441,11 @@
     if (!prefersReduced) {
       parallaxEls.forEach((el) => {
         const speed = parseFloat(el.getAttribute('data-parallax') || '0.12');
-        el.style.transform = `translate3d(0, calc(-48% + ${sy * speed}px), 0)`;
+        if (el.classList.contains('hero__bg-full')) {
+          el.style.transform = `translate3d(0, ${sy * speed}px, 0)`;
+        } else {
+          el.style.transform = `translate3d(0, calc(-48% + ${sy * speed}px), 0)`;
+        }
       });
     }
 
@@ -437,10 +473,10 @@
       });
     }
 
-    let currentId = '';
+    let currentId = 'top';
     trackedSections.forEach((sec) => {
       if (sec.getBoundingClientRect().top <= window.innerHeight * 0.38) {
-        currentId = sec.id;
+        currentId = sec.id === 'hero' ? 'top' : sec.id;
       }
     });
     navLinks.forEach((link) => {
@@ -580,6 +616,17 @@
       selectServiceChipAndScroll(previewCta.getAttribute('data-service-target'));
     });
   }
+
+  // Pricing tier CTA buttons pre-select target investment & scroll to inquiry
+  document.querySelectorAll('[data-select-budget]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const budgetVal = btn.getAttribute('data-select-budget');
+      const budgetSelect = document.getElementById('client-budget');
+      if (budgetSelect && budgetVal) budgetSelect.value = budgetVal;
+      const contactEl = document.getElementById('contact');
+      if (contactEl) contactEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
 
   /* ------------------------------------------------------------------------
      9. WORK FILTER + 3D TILT & SPOTLIGHT GLOW + CASE STUDY DRAWER

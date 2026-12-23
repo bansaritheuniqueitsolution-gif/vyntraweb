@@ -54,15 +54,17 @@
        ===================================================================== -->
   <header class="site-header" id="site-header">
     <a href="#top" class="header-brand" data-cursor="HOME" aria-label="Vyntra Creative Studio Home">
-      <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" />
+      <img src="assets/vyntra-logo-cream.png" alt="Vyntra Creative Studio" class="header-brand__logo header-brand__logo--cream" />
+      <img src="assets/vyntra-logo-oxblood.png" alt="" class="header-brand__logo header-brand__logo--oxblood" aria-hidden="true" />
     </a>
 
     <nav class="header-nav" aria-label="Primary Navigation">
-      <a href="#manifesto" class="header-nav__link">Studio</a>
+      <a href="#top" class="header-nav__link is-active">Home</a>
       <a href="#services" class="header-nav__link">Services</a>
-      <a href="#work" class="header-nav__link">Work</a>
-      <a href="#process" class="header-nav__link">Process</a>
+      <a href="#work" class="header-nav__link">Portfolio</a>
+      <a href="#pricing" class="header-nav__link">Pricing</a>
       <a href="#contact" class="header-nav__link">Contact</a>
+      <a href="#manifesto" class="header-nav__link">About</a>
     </nav>
 
     <div class="header-actions">
@@ -81,11 +83,12 @@
   <!-- Mobile Fullscreen Drawer -->
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <div class="mobile-menu__links">
-      <a href="#manifesto" class="mobile-menu__link"><span>01</span> Studio</a>
+      <a href="#top" class="mobile-menu__link"><span>01</span> Home</a>
       <a href="#services" class="mobile-menu__link"><span>02</span> Services</a>
-      <a href="#work" class="mobile-menu__link"><span>03</span> Work</a>
-      <a href="#process" class="mobile-menu__link"><span>04</span> Process</a>
+      <a href="#work" class="mobile-menu__link"><span>03</span> Portfolio</a>
+      <a href="#pricing" class="mobile-menu__link"><span>04</span> Pricing</a>
       <a href="#contact" class="mobile-menu__link"><span>05</span> Contact</a>
+      <a href="#manifesto" class="mobile-menu__link"><span>06</span> About</a>
     </div>
     <div class="mobile-menu__foot">
       <p>hello@vyntrastudio.com</p>
@@ -102,8 +105,8 @@
       <canvas id="hero-canvas" aria-hidden="true"></canvas>
       <div class="hero__grid-lines" aria-hidden="true"></div>
 
-      <div class="hero__media-wrap" data-parallax="0.14">
-        <img src="assets/hero-sculpture.jpg" alt="Vyntra abstract liquid glass and bone stone sculpture" class="hero__media" />
+      <div class="hero__media-wrap hero__bg-full" data-parallax="0.12">
+        <img src="assets/hero-bg.jpg" alt="Draped oxblood velvet silk and smoked champagne glass backdrop" class="hero__media" />
       </div>
       <div class="hero__vignette" aria-hidden="true"></div>
 
@@ -258,7 +261,7 @@
         <div class="stats-strip" data-reveal>
           <div class="stat-item">
             <span class="stat-item__idx">01</span>
-            <div class="stat-item__value"><span data-count="6">0</span></div>
+            <div class="stat-item__value"><span data-count="10">0</span></div>
             <div class="stat-item__label">Integrated Disciplines</div>
           </div>
           <div class="stat-item">
@@ -301,7 +304,7 @@
           <div>
             <span class="eyebrow"><span class="eyebrow__dot"></span> What We Do</span>
             <h2 class="section-title">
-              Six disciplines,<br />
+              Ten disciplines,<br />
               <span class="serif-italic text-champagne">infinite</span> momentum.
             </h2>
           </div>
@@ -446,6 +449,94 @@
               </div>
             </article>
 
+            <!-- 07 Performance Marketing & Paid Ads -->
+            <article class="service-row" data-service-index="6" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
+              <div class="service-row__head">
+                <span class="service-row__num">07</span>
+                <h3 class="service-row__title">Performance Marketing &amp; Paid Ads</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Data-backed Meta, Google, and YouTube ad campaigns paired with scroll-stopping creative testing to lower acquisition costs and scale qualified leads and sales predictably.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Meta Ads</span>
+                    <span class="service-tag">Google Ads</span>
+                    <span class="service-tag">Retargeting</span>
+                    <span class="service-tag">ROAS Optimization</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 08 SEO & Growth Strategy -->
+            <article class="service-row" data-service-index="7" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
+              <div class="service-row__head">
+                <span class="service-row__num">08</span>
+                <h3 class="service-row__title">SEO &amp; Growth Strategy</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Compound organic visibility through technical site audits, high-intent search content, local SEO dominance, and analytics dashboards built around revenue — not vanity clicks.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Technical SEO</span>
+                    <span class="service-tag">Local SEO</span>
+                    <span class="service-tag">Search Content</span>
+                    <span class="service-tag">Analytics &amp; Reporting</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 09 E-Commerce & Conversion Funnels -->
+            <article class="service-row" data-service-index="8" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
+              <div class="service-row__head">
+                <span class="service-row__num">09</span>
+                <h3 class="service-row__title">E-Commerce &amp; Conversion Funnels</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    High-converting Shopify storefronts, product launch landing pages, checkout UX refinements, and automated email/WhatsApp retention flows built to maximize order value.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Shopify Builds</span>
+                    <span class="service-tag">Landing Pages</span>
+                    <span class="service-tag">CRO Audits</span>
+                    <span class="service-tag">Retention Flows</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 10 Photography & Art Direction -->
+            <article class="service-row" data-service-index="9" data-cursor="EXPLORE" role="button" tabindex="0" aria-expanded="false">
+              <div class="service-row__head">
+                <span class="service-row__num">10</span>
+                <h3 class="service-row__title">Photography &amp; Art Direction</h3>
+                <span class="service-row__arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="service-row__body">
+                <div class="service-row__body-inner">
+                  <p class="service-row__desc">
+                    Studio-lit product photography, editorial lookbooks, lifestyle shoots, and bespoke set styling crafted to give every campaign, website, and social feed a cohesive visual signature.
+                  </p>
+                  <div class="service-tags">
+                    <span class="service-tag">Product Shoots</span>
+                    <span class="service-tag">Lookbooks</span>
+                    <span class="service-tag">Set Styling</span>
+                    <span class="service-tag">Retouching</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
           </div>
 
           <!-- Sticky Floating Visual Preview -->
@@ -460,9 +551,13 @@
               <img src="assets/work-branding.jpg" alt="Branding showcase" class="services-preview__img" data-preview-img="3" />
               <img src="assets/work-social.jpg" alt="Social media marketing showcase" class="services-preview__img" data-preview-img="4" />
               <img src="assets/work-web.jpg" alt="Website development showcase" class="services-preview__img" data-preview-img="5" />
+              <img src="assets/hero-bg.jpg" alt="Performance marketing and paid ads showcase" class="services-preview__img" data-preview-img="6" />
+              <img src="assets/work-web.jpg" alt="SEO and growth strategy showcase" class="services-preview__img services-preview__img--alt" data-preview-img="7" />
+              <img src="assets/work-branding.jpg" alt="E-commerce and conversion funnels showcase" class="services-preview__img services-preview__img--alt" data-preview-img="8" />
+              <img src="assets/work-content.jpg" alt="Photography and art direction showcase" class="services-preview__img services-preview__img--alt" data-preview-img="9" />
               <div class="services-preview__overlay"></div>
               <span class="services-preview__badge" id="preview-badge">01 / DESIGNING</span>
-              <span class="services-preview__counter" id="preview-counter">01 / 06</span>
+              <span class="services-preview__counter" id="preview-counter">01 / 10</span>
             </div>
             <div class="services-preview__content">
               <h3 class="services-preview__heading" id="preview-heading">Editorial Graphic &amp; UI Systems</h3>
@@ -482,6 +577,71 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         OUR ADVANTAGE — WHY VYNTRA? (CLEAN LIGHT EDITORIAL GRID)
+         =================================================================== -->
+    <section class="advantage-section" id="advantage">
+      <div class="container">
+        <div class="advantage-header" data-reveal>
+          <span class="advantage-eyebrow">Our Advantage</span>
+          <h2 class="advantage-title">Why Vyntra?</h2>
+          <p class="advantage-subtitle">
+            We build around measurable business objectives, transparent collaboration, and uncompromising creative standards.
+          </p>
+        </div>
+
+        <div class="advantage-grid">
+          <article class="adv-card" data-reveal>
+            <span class="adv-card__num">01 // SPEED</span>
+            <h3 class="adv-card__title">Rapid Execution</h3>
+            <p class="adv-card__desc">
+              Lean production cycles mean quick turnaround times on content shoots, design revisions, and web updates without cutting corners.
+            </p>
+          </article>
+
+          <article class="adv-card delay-1" data-reveal>
+            <span class="adv-card__num">02 // CRAFT</span>
+            <h3 class="adv-card__title">Premium Quality</h3>
+            <p class="adv-card__desc">
+              We reject cookie-cutter templates. Every reel hook, design layout, and website architecture is thoughtfully crafted to make your brand look superior.
+            </p>
+          </article>
+
+          <article class="adv-card delay-2" data-reveal>
+            <span class="adv-card__num">03 // VALUE</span>
+            <h3 class="adv-card__title">Transparent Pricing</h3>
+            <p class="adv-card__desc">
+              High-end studio quality delivered at sensible, upfront pricing tailored specifically for scaling brands and ambitious enterprises.
+            </p>
+          </article>
+
+          <article class="adv-card" data-reveal>
+            <span class="adv-card__num">04 // INNOVATION</span>
+            <h3 class="adv-card__title">Smart Automation</h3>
+            <p class="adv-card__desc">
+              Modern creative workflows paired with intelligent analytics and conversion automation keep your campaigns performing around the clock.
+            </p>
+          </article>
+
+          <article class="adv-card delay-1" data-reveal>
+            <span class="adv-card__num">05 // OUTCOMES</span>
+            <h3 class="adv-card__title">Business-Focused Strategy</h3>
+            <p class="adv-card__desc">
+              We prioritize inquiries, bookings, footfall, and revenue growth — aligning every creative frame with numbers that actually move your business.
+            </p>
+          </article>
+
+          <article class="adv-card delay-2" data-reveal>
+            <span class="adv-card__num">06 // TEAM</span>
+            <h3 class="adv-card__title">Direct Director Access</h3>
+            <p class="adv-card__desc">
+              No endless account-manager chains. Work directly with the designers, editors, strategists, and developers crafting your brand every day.
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -700,9 +860,104 @@
     </section>
 
     <!-- ===================================================================
-         CLIENT VOICES & SHOWREEL POSTER (DARK OXBLOOD #2D0E13)
+         PRICING / ENGAGEMENT PACKAGES (DARK OXBLOOD)
          =================================================================== -->
-    <section class="section-dark section-dark--ambient" id="voices">
+    <section class="section-dark section-dark--ambient" id="pricing">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span> Pricing &amp; Packages</span>
+            <h2 class="section-title">
+              Transparent plans,<br />
+              <span class="serif-italic text-champagne">built</span> to scale.
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            Flexible monthly retainers and one-time flagship launches tailored to your goals — zero hidden retainers or surprise invoices.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card" data-reveal>
+            <div class="price-card__top">
+              <span class="price-card__tier">01 // Starter</span>
+              <h3 class="price-card__name">Brand &amp; Social Essentials</h3>
+              <p class="price-card__desc">Ideal for growing businesses building a consistent, polished presence online.</p>
+            </div>
+            <div class="price-card__amount">
+              <strong>Custom Quote</strong>
+              <span>Monthly Retainer</span>
+            </div>
+            <ul class="price-card__list">
+              <li>12 Designed Posts &amp; Carousels</li>
+              <li>6 Short-Form Reels &amp; Edits</li>
+              <li>Monthly Content Calendar &amp; Copy</li>
+              <li>Account Scheduling &amp; Management</li>
+              <li>Monthly Performance Snapshot</li>
+            </ul>
+            <button type="button" class="btn btn--ghost btn--full" data-select-budget="Single Campaign / Project" data-magnetic>
+              <span class="btn__bg"></span>
+              <span class="btn__text">Request Starter Quote</span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </button>
+          </article>
+
+          <article class="price-card is-featured" data-reveal>
+            <span class="price-card__badge">Most Popular</span>
+            <div class="price-card__top">
+              <span class="price-card__tier">02 // Growth</span>
+              <h3 class="price-card__name">Full Creative Retainer</h3>
+              <p class="price-card__desc">Our dedicated design, video, content, social, and paid growth engine under one roof.</p>
+            </div>
+            <div class="price-card__amount">
+              <strong>Custom Quote</strong>
+              <span>Monthly Partnership</span>
+            </div>
+            <ul class="price-card__list">
+              <li>20+ Editorial Posts &amp; Campaign Assets</li>
+              <li>12 High-Retention Reels &amp; Motion Cuts</li>
+              <li>Meta &amp; Google Paid Ad Management</li>
+              <li>Monthly Shoot &amp; Art Direction</li>
+              <li>Direct Creative Director &amp; Live Reporting</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--full" data-select-budget="Monthly Retainer" data-magnetic>
+              <span class="btn__bg"></span>
+              <span class="btn__text">Start Growth Partnership</span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </button>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <div class="price-card__top">
+              <span class="price-card__tier">03 // Flagship</span>
+              <h3 class="price-card__name">Full Rebrand + Website</h3>
+              <p class="price-card__desc">Complete visual identity, launch films, and a custom-coded conversion website.</p>
+            </div>
+            <div class="price-card__amount">
+              <strong>Custom Quote</strong>
+              <span>One-Time Launch</span>
+            </div>
+            <ul class="price-card__list">
+              <li>Brand Strategy, Logo &amp; Guidelines</li>
+              <li>Custom Responsive Website &amp; SEO</li>
+              <li>E-Commerce / Funnel Architecture</li>
+              <li>Launch Photography &amp; Brand Film</li>
+              <li>30-Day Post-Launch Priority Support</li>
+            </ul>
+            <button type="button" class="btn btn--ghost btn--full" data-select-budget="Full Rebrand + Website" data-magnetic>
+              <span class="btn__bg"></span>
+              <span class="btn__text">Book Flagship Launch</span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CLIENT VOICES & SHOWREEL POSTER (DARK VELVET)
+         =================================================================== -->
+    <section class="section-velvet" id="voices">
       <div class="container">
         <div class="testimonials-wrap">
           <div class="testimonial-box" data-reveal>
@@ -845,6 +1100,10 @@
                   <button type="button" class="chip-btn is-selected" data-value="Branding" aria-pressed="true">Branding</button>
                   <button type="button" class="chip-btn" data-value="Social Media" aria-pressed="false">Social Media</button>
                   <button type="button" class="chip-btn" data-value="Website Development" aria-pressed="false">Web Development</button>
+                  <button type="button" class="chip-btn" data-value="Performance Marketing" aria-pressed="false">Paid Ads</button>
+                  <button type="button" class="chip-btn" data-value="SEO & Growth" aria-pressed="false">SEO &amp; Growth</button>
+                  <button type="button" class="chip-btn" data-value="E-Commerce" aria-pressed="false">E-Commerce</button>
+                  <button type="button" class="chip-btn" data-value="Photography" aria-pressed="false">Photography</button>
                 </div>
               </div>
 
@@ -929,10 +1188,11 @@
           <p class="footer-heading">Navigation</p>
           <ul class="footer-links">
             <li><a href="#top">Home</a></li>
-            <li><a href="#manifesto">Philosophy</a></li>
             <li><a href="#services">Services</a></li>
-            <li><a href="#work">Selected Work</a></li>
-            <li><a href="#process">Process</a></li>
+            <li><a href="#work">Portfolio</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#manifesto">About</a></li>
           </ul>
         </div>
 
@@ -945,6 +1205,10 @@
             <li><a href="#services" data-jump-service="3">Branding</a></li>
             <li><a href="#services" data-jump-service="4">Social Media Management</a></li>
             <li><a href="#services" data-jump-service="5">Website Development</a></li>
+            <li><a href="#services" data-jump-service="6">Performance Marketing</a></li>
+            <li><a href="#services" data-jump-service="7">SEO &amp; Growth Strategy</a></li>
+            <li><a href="#services" data-jump-service="8">E-Commerce &amp; Funnels</a></li>
+            <li><a href="#services" data-jump-service="9">Photography &amp; Art Direction</a></li>
           </ul>
         </div>
 
